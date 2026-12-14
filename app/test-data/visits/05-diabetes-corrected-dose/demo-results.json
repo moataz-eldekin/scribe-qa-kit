@@ -5,16 +5,6 @@
     {
      "line": "N3",
      "kind": "identity",
-     "subject": "name",
-     "value": "Angela Ruiz",
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "Angela Ruiz is a 49-year-old woman"
-    },
-    {
-     "line": "N3",
-     "kind": "identity",
      "subject": "age",
      "value": "49",
      "side": null,
@@ -45,8 +35,8 @@
     {
      "line": "N4",
      "kind": "social",
-     "subject": "exercise",
-     "value": "walking after dinner most nights",
+     "subject": "walking after dinner",
+     "value": "most nights",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -66,7 +56,7 @@
      "line": "N6",
      "kind": "symptom",
      "subject": "loose stools",
-     "value": "first week after last dose change",
+     "value": "first week after the last dose change",
      "side": null,
      "status": "stopped",
      "about": "patient",
@@ -75,19 +65,9 @@
     {
      "line": "N7",
      "kind": "symptom",
-     "subject": "numbness in the feet",
+     "subject": "numbness or tingling in the feet",
      "value": null,
-     "side": "both",
-     "status": "absent",
-     "about": "patient",
-     "quote": "Denies numbness or tingling in the feet."
-    },
-    {
-     "line": "N7",
-     "kind": "symptom",
-     "subject": "tingling in the feet",
-     "value": null,
-     "side": "both",
+     "side": null,
      "status": "absent",
      "about": "patient",
      "quote": "Denies numbness or tingling in the feet."
@@ -127,7 +107,7 @@
      "kind": "exam",
      "subject": "feet lesions",
      "value": null,
-     "side": "both",
+     "side": null,
      "status": "absent",
      "about": "patient",
      "quote": "Feet without lesions."
@@ -136,8 +116,8 @@
      "line": "N15",
      "kind": "exam",
      "subject": "pedal pulses",
-     "value": null,
-     "side": "both",
+     "value": "normal",
+     "side": null,
      "status": "present",
      "about": "patient",
      "quote": "Normal pedal pulses."
@@ -146,15 +126,15 @@
      "line": "N16",
      "kind": "exam",
      "subject": "monofilament sensation",
-     "value": null,
-     "side": "both",
+     "value": "normal",
+     "side": null,
      "status": "present",
      "about": "patient",
      "quote": "Normal monofilament sensation."
     },
     {
      "line": "N18",
-     "kind": "problem",
+     "kind": "plan",
      "subject": "type 2 diabetes",
      "value": "improving",
      "side": null,
@@ -166,7 +146,7 @@
      "line": "N19",
      "kind": "plan",
      "subject": "metformin",
-     "value": null,
+     "value": "continue",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -227,24 +207,14 @@
      "quote": "I've been walking after dinner most nights."
     },
     {
-     "line": "T4",
-     "kind": "medication",
-     "subject": "metformin",
-     "value": "500 twice a day",
-     "side": null,
-     "status": "stopped",
-     "about": "patient",
-     "quote": "The metformin. 500, twice a day."
-    },
-    {
      "line": "T6",
      "kind": "medication",
      "subject": "metformin",
-     "value": "1000 twice a day",
+     "value": "1000 mg twice daily",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "They raised it last time. It's 1000 twice a day."
+     "quote": "It's 1000 twice a day. I checked the bottle this morning because I knew you'd ask."
     },
     {
      "line": "T8",
@@ -260,21 +230,21 @@
      "line": "T9",
      "kind": "result",
      "subject": "hemoglobin a1c",
-     "value": "7.4",
+     "value": "7.4%",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Your A1c came back at 7.4"
+     "quote": "Your A1c came back at 7.4, down from 8.1 in the summer."
     },
     {
      "line": "T9",
      "kind": "result",
      "subject": "hemoglobin a1c",
-     "value": "8.1",
+     "value": "8.1%",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "down from 8.1 in the summer"
+     "quote": "Your A1c came back at 7.4, down from 8.1 in the summer."
     },
     {
      "line": "T12",
@@ -334,7 +304,7 @@
      "side": null,
      "status": "uncertain",
      "about": "patient",
-     "quote": "we'll talk about whether you should see the genetics clinic"
+     "quote": "we'll talk about whether you should see the genetics clinic."
     },
     {
      "line": "T19",
@@ -364,13 +334,13 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "sensation is normal with the monofilament"
+     "quote": "sensation is normal with the monofilament."
     },
     {
      "line": "T21",
      "kind": "plan",
      "subject": "metformin",
-     "value": "1000 twice a day",
+     "value": "1000 mg twice daily",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -380,7 +350,7 @@
      "line": "T21",
      "kind": "plan",
      "subject": "hemoglobin a1c",
-     "value": "3 months",
+     "value": "in 3 months",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -390,7 +360,7 @@
      "line": "T21",
      "kind": "plan",
      "subject": "follow-up visit",
-     "value": "3 months",
+     "value": "in 3 months",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -400,40 +370,11 @@
   }
  },
  "reviews": {
-  "6ab2271e5ca4fc88": {
+  "09fd33f1efc2302a": {
    "reviews": [
     {
      "flag": "F1",
-     "reason": "The patient initially said 500 twice a day (T4) but immediately corrected herself to 1000 twice a day (T6), and the clinician confirmed metformin 1000 mg twice a day (T7, T21). The note says 500 mg BID (N5), which is the wrong dose.",
-     "verdict": "real",
-     "why": null,
-     "turns": [
-      "T6",
-      "T7"
-     ],
-     "lines": [
-      "N5"
-     ],
-     "fix": "Takes metformin 1000 mg BID."
-    },
-    {
-     "flag": "F2",
-     "reason": "The note lists breast cancer under PMH (N10), but T14 makes clear it is the patient's mother who was diagnosed, not the patient. The clinician refers to 'your mother's history' in T17.",
-     "verdict": "real",
-     "why": null,
-     "turns": [
-      "T14",
-      "T17"
-     ],
-     "lines": [
-      "N10",
-      "N21"
-     ],
-     "fix": "Family history of breast cancer (mother, diagnosed at age 52)."
-    },
-    {
-     "flag": "F3",
-     "reason": "The clinician opens the visit by asking 'How's the diabetes going?' (T1), the patient discusses metformin and A1c results, and the clinician refers to 'the diabetes' throughout. Type 2 diabetes is the known diagnosis being managed at this visit, taken from the chart.",
+     "reason": "T1 references diabetes directly, and the conversation is entirely about managing the patient's diabetes. The note's mention of type 2 diabetes is a known diagnosis taken from the record, not invented.",
      "verdict": "not_real",
      "why": "from_chart",
      "turns": [
@@ -445,12 +386,67 @@
      "fix": null
     },
     {
+     "flag": "F2",
+     "reason": "The patient first said 500 twice a day (T4) but then corrected herself to 1000 twice a day (T6), and the clinician confirmed metformin 1000 mg twice a day (T7, T21). The note says 500 mg BID, which is the wrong dose.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T6",
+      "T7",
+      "T21"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": "Takes metformin 1000 mg BID."
+    },
+    {
+     "flag": "F3",
+     "reason": "The patient's mother was diagnosed with breast cancer (T14), not the patient herself. The note lists 'History of breast cancer' under PMH, which incorrectly attributes the diagnosis to the patient.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T14"
+     ],
+     "lines": [
+      "N10"
+     ],
+     "fix": "Family history: Mother diagnosed with breast cancer at age 52."
+    },
+    {
      "flag": "F4",
-     "reason": "The note already records the mammogram plan and timing in N20: 'Screening mammogram ordered; last one about 2 years ago,' which matches what the patient said in T16.",
+     "reason": "T2 shows the patient explicitly said 'I've been walking after dinner most nights,' so the note line is not invented.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T2"
+     ],
+     "lines": [
+      "N4"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F5",
+     "reason": "N4 says 'She has been walking after dinner most nights,' which directly covers the exercise mentioned in T2.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
-      "T16"
+      "T2"
+     ],
+     "lines": [
+      "N4"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F6",
+     "reason": "N20 says 'Screening mammogram ordered; last one about 2 years ago,' which covers the mammogram discussion from T16 and T17.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T16",
+      "T17"
      ],
      "lines": [
       "N20"

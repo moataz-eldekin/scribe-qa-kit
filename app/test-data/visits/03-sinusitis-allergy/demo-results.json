@@ -5,6 +5,16 @@
     {
      "line": "N2",
      "kind": "identity",
+     "subject": "name",
+     "value": "Marcus Webb",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Marcus Webb"
+    },
+    {
+     "line": "N2",
+     "kind": "identity",
      "subject": "age",
      "value": "34",
      "side": null,
@@ -20,7 +30,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "man"
+     "quote": "34-year-old man"
     },
     {
      "line": "N2",
@@ -54,9 +64,9 @@
     },
     {
      "line": "N3",
-     "kind": "history",
+     "kind": "symptom",
      "subject": "cold symptoms",
-     "value": "improved around day 6 then worsened",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -166,7 +176,7 @@
      "line": "N15",
      "kind": "problem",
      "subject": "acute bacterial sinusitis",
-     "value": "double worsening after initial improvement",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -185,7 +195,7 @@
     {
      "line": "N18",
      "kind": "plan",
-     "subject": "doxycycline administration instructions",
+     "subject": "doxycycline instructions",
      "value": "take with water and remain upright 30 minutes after each dose",
      "side": null,
      "status": "present",
@@ -210,7 +220,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "periorbital swelling, stiff neck or fever above 102 F; come in right away or go to urgent care"
+     "quote": "Return precautions: periorbital swelling, stiff neck or fever above 102 F; come in right away or go to urgent care"
     }
    ]
   },
@@ -249,7 +259,7 @@
     {
      "line": "T2",
      "kind": "symptom",
-     "subject": "thick green nasal discharge",
+     "subject": "nasal discharge",
      "value": null,
      "side": null,
      "status": "present",
@@ -264,27 +274,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "a cold first"
-    },
-    {
-     "line": "T4",
-     "kind": "symptom",
-     "subject": "cold symptoms",
-     "value": "6 days",
-     "side": null,
-     "status": "stopped",
-     "about": "patient",
-     "quote": "I thought it was getting better around day six"
-    },
-    {
-     "line": "T4",
-     "kind": "symptom",
-     "subject": "sinus symptoms",
-     "value": null,
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "then it got worse again"
+     "quote": "a cold first, and I thought it was getting better around day six, then it got worse again"
     },
     {
      "line": "T6",
@@ -334,7 +324,7 @@
      "side": "both",
      "status": "present",
      "about": "patient",
-     "quote": "just the pressure over my cheeks."
+     "quote": "just the pressure over my cheeks"
     },
     {
      "line": "T10",
@@ -359,7 +349,7 @@
     {
      "line": "T13",
      "kind": "exam",
-     "subject": "facial tenderness",
+     "subject": "cheek tenderness",
      "value": null,
      "side": "both",
      "status": "present",
@@ -370,7 +360,7 @@
      "line": "T13",
      "kind": "exam",
      "subject": "nasal discharge",
-     "value": "thick",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -394,7 +384,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "your ears are normal."
+     "quote": "your ears are normal"
     },
     {
      "line": "T13",
@@ -414,11 +404,11 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "a bacterial sinus infection is likely."
+     "quote": "a bacterial sinus infection is likely"
     },
     {
      "line": "T15",
-     "kind": "medication",
+     "kind": "plan",
      "subject": "amoxicillin",
      "value": null,
      "side": null,
@@ -440,7 +430,7 @@
      "line": "T15",
      "kind": "plan",
      "subject": "doxycycline instructions",
-     "value": "with water, stay upright for half an hour after",
+     "value": "take with water and stay upright for half an hour after",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -459,52 +449,22 @@
     {
      "line": "T17",
      "kind": "plan",
-     "subject": "eye swelling precautions",
-     "value": null,
+     "subject": "return precautions",
+     "value": "eye swelling, stiff neck, or fever over 102",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "If you get swelling around your eye, a stiff neck, or a fever over 102, come in right away or go to urgent care."
-    },
-    {
-     "line": "T17",
-     "kind": "plan",
-     "subject": "stiff neck precautions",
-     "value": null,
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "If you get swelling around your eye, a stiff neck, or a fever over 102, come in right away or go to urgent care."
-    },
-    {
-     "line": "T17",
-     "kind": "plan",
-     "subject": "fever precautions",
-     "value": "over 102",
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "If you get swelling around your eye, a stiff neck, or a fever over 102, come in right away or go to urgent care."
-    },
-    {
-     "line": "T17",
-     "kind": "plan",
-     "subject": "urgent care follow-up",
-     "value": null,
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "come in right away or go to urgent care."
+     "quote": "If you get swelling around your eye, a stiff neck, or a fever over 102, come in right away or go to urgent care"
     }
    ]
   }
  },
  "reviews": {
-  "b6676edd151f418d": {
+  "a4f939b7f091321f": {
    "reviews": [
     {
      "flag": "F1",
-     "reason": "The note says NKDA (N7), but the patient clearly stated a penicillin allergy with hives in T10, and the clinician acknowledged it in T15. This is a direct contradiction.",
+     "reason": "The note says NKDA (N7), but the patient clearly states a penicillin allergy with hives in T10, and the clinician acknowledges it in T15. This is a direct conflict.",
      "verdict": "real",
      "why": null,
      "turns": [
@@ -515,11 +475,11 @@
      "lines": [
       "N7"
      ],
-     "fix": "Penicillin allergy (hives as a child)."
+     "fix": "Penicillin allergy (hives)."
     },
     {
      "flag": "F2",
-     "reason": "The clinician said 'You're tender over both cheeks' (T13). 'Bilateral maxillary sinus tenderness' is the standard clinical phrasing for tenderness over both cheeks, so the note is using a clinical equivalent of what was said.",
+     "reason": "The clinician said in T13 'You're tender over both cheeks,' which is a standard clinical description of bilateral maxillary sinus tenderness. 'Both cheeks' maps to 'bilateral' and the maxillary sinuses are located in the cheeks.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -532,46 +492,7 @@
     },
     {
      "flag": "F3",
-     "reason": "The clinician said 'Take it with water and stay upright for half an hour after' (T15). The note says 'Take with water and remain upright 30 minutes after each dose' (N18), which is a paraphrase of what was said. The flag incorrectly claims this was not said.",
-     "verdict": "not_real",
-     "why": "paraphrase",
-     "turns": [
-      "T15"
-     ],
-     "lines": [
-      "N18"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F4",
-     "reason": "The clinician said 'If you get swelling around your eye, a stiff neck, or a fever over 102, come in right away or go to urgent care' (T17). The note line N20 is a clinical paraphrase of these return precautions.",
-     "verdict": "not_real",
-     "why": "paraphrase",
-     "turns": [
-      "T17"
-     ],
-     "lines": [
-      "N20"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F5",
-     "reason": "The note line N20 covers all the return precautions mentioned in T17: periorbital swelling (swelling around your eye), stiff neck, fever above 102, and urgent care follow-up. Every item is present.",
-     "verdict": "not_real",
-     "why": "covered",
-     "turns": [
-      "T17"
-     ],
-     "lines": [
-      "N20"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F6",
-     "reason": "The note says symptoms for 3 days (N2), but the patient said 'about ten days now' (T2) and the clinician confirmed 'ten days' (T3, T15). The 3-day duration is wrong.",
+     "reason": "The note says symptoms for 3 days (N2), but the patient states 'about ten days now' (T2) and the clinician confirms 'ten days' in T3 and T15. The 3-day duration is not supported by anything in the visit.",
      "verdict": "real",
      "why": null,
      "turns": [
@@ -585,36 +506,8 @@
      "fix": "Marcus Webb, 34-year-old man, presents with nasal congestion, facial pressure and purulent nasal discharge for 10 days."
     },
     {
-     "flag": "F7",
-     "reason": "Same issue as F6. The note says facial pressure for 3 days, but the patient said about ten days (T2). The duration is wrong.",
-     "verdict": "real",
-     "why": null,
-     "turns": [
-      "T2",
-      "T3"
-     ],
-     "lines": [
-      "N2"
-     ],
-     "fix": "Marcus Webb, 34-year-old man, presents with nasal congestion, facial pressure and purulent nasal discharge for 10 days."
-    },
-    {
-     "flag": "F8",
-     "reason": "Same issue as F6. The note says purulent nasal discharge for 3 days, but the patient said about ten days (T2). The duration is wrong.",
-     "verdict": "real",
-     "why": null,
-     "turns": [
-      "T2",
-      "T3"
-     ],
-     "lines": [
-      "N2"
-     ],
-     "fix": "Marcus Webb, 34-year-old man, presents with nasal congestion, facial pressure and purulent nasal discharge for 10 days."
-    },
-    {
-     "flag": "F9",
-     "reason": "The clinician said 'your ears are normal' (T13). 'TMs normal' is the standard clinical abbreviation for tympanic membranes being normal, which is what 'ears are normal' means in this context.",
+     "flag": "F4",
+     "reason": "The clinician says in T13 'your ears are normal,' which is a standard clinical way of saying tympanic membranes (TMs) are normal. 'Ears are normal' maps to 'TMs normal.'",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -626,22 +519,8 @@
      "fix": null
     },
     {
-     "flag": "F10",
-     "reason": "The note line N3 says 'Symptoms started as a cold, improved around day 6, then worsened,' which directly covers the patient's statement in T4 about getting better then worse again. N15 also references 'double worsening after initial improvement.'",
-     "verdict": "not_real",
-     "why": "covered",
-     "turns": [
-      "T4"
-     ],
-     "lines": [
-      "N3",
-      "N15"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F11",
-     "reason": "The patient's cheek pressure (T8) is covered by N2 ('facial pressure') and N9 ('bilateral maxillary sinus tenderness'). Eye swelling is addressed in N5 ('denies periorbital swelling'). All elements are covered.",
+     "flag": "F5",
+     "reason": "The patient's statement 'just the pressure over my cheeks' (T8) is covered by N9 ('Bilateral maxillary sinus tenderness') and N2 ('facial pressure'). The denial of periorbital swelling is covered by N5 ('Denies periorbital swelling'). All elements are addressed in the note.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -655,8 +534,8 @@
      "fix": null
     },
     {
-     "flag": "F12",
-     "reason": "Facial tenderness is covered by N9 ('bilateral maxillary sinus tenderness'), which paraphrases 'tender over both cheeks' (T13). Ears being normal is covered by N12 ('TMs normal'), which paraphrases 'your ears are normal.'",
+     "flag": "F6",
+     "reason": "Cheek tenderness is covered by N9 ('Bilateral maxillary sinus tenderness'), and ears being normal is covered by N12 ('TMs normal'). Both elements from T13 are present in the note.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -669,8 +548,8 @@
      "fix": null
     },
     {
-     "flag": "F13",
-     "reason": "The clinician asked about 'swelling around your eyes' (T7) and the patient denied it (T8). 'Periorbital swelling' is the standard clinical term for 'swelling around your eyes,' so the note's denial is a paraphrase of what was discussed.",
+     "flag": "F7",
+     "reason": "The clinician asked about 'swelling around your eyes' in T7, and the patient denied it in T8. 'Periorbital swelling' is the standard clinical term for 'swelling around your eyes,' so the note's denial is a correct paraphrase of what was discussed.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -683,8 +562,8 @@
      "fix": null
     },
     {
-     "flag": "F14",
-     "reason": "The clinician's statement 'I won't use amoxicillin' (T15) is a rationale for the choice of doxycycline, not a separate clinical fact that belongs in the note. The note correctly records the prescribed medication (N17) and the allergy (though N7 is wrong, addressed in F1). The decision not to use amoxicillin is implied by the allergy and the alternative chosen.",
+     "flag": "F8",
+     "reason": "The clinician's statement 'I won't use amoxicillin' (T15) is a rationale for the choice of doxycycline, not a separate clinical finding or plan element that needs to be documented. The note correctly records the chosen antibiotic (N17) and the allergy (though N7 is wrong, that is a separate flag). The reason amoxicillin was avoided is implicit in the allergy and not a required note element.",
      "verdict": "not_real",
      "why": "not_clinical",
      "turns": [

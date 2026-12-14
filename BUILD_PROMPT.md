@@ -15,7 +15,7 @@ After the build, follow [Part 2](#part-2-after-the-build) to log in, run a first
 ## Part 1: the prompt
 
 ````text
-Build a production-quality scribe QA web app on the Sully API for a clinic (seed organization for the printed report: "Lakeview Family Health"). A provider adds one visit: the transcript of the conversation and the note a scribe wrote from it, plus who wrote the note. The app: (1) numbers every turn of the conversation (T1, T2 ...) with who spoke and every line of the note (N1, N2 ...) under its section, (2) Sully Text to JSON reads both in chunks and returns every clinical fact with its line or turn and the exact words, (3) plain code matches every note fact to what was said and raises three kinds of flag (not said in the visit, contradicts the visit, left out of the note) with a severity, (4) Sully M1 rechecks each flag and writes the fix, (5) plain code checks every answer, gives M1 one rewrite if a check fails, and keeps plain code's flag when an answer still fails. The provider reads each flag next to the note line and the turns behind it, confirms or dismisses it, signs the check, and prints the report. The home page scores each scribe across checks and exports a CSV. The app never edits the note. Work step by step, run the code as you go, and do not stop until every check in "Verify" passes.
+Build a production-quality scribe QA web app on the Sully API for a clinic. A provider adds one visit: the transcript of the conversation and the note a scribe wrote from it, plus who wrote the note. The app: (1) numbers every turn of the conversation (T1, T2 ...) with who spoke and every line of the note (N1, N2 ...) under its section, (2) Sully Text to JSON reads both in chunks and returns every clinical fact with its line or turn and the exact words, (3) plain code matches every note fact to what was said and raises three kinds of flag (not said in the visit, contradicts the visit, left out of the note) with a severity, (4) Sully M1 rechecks each flag and writes the fix, (5) plain code checks every answer, gives M1 one rewrite if a check fails, and keeps plain code's flag when an answer still fails. The provider reads each flag next to the note line and the turns behind it, confirms or dismisses it, signs the check, and prints the report. The home page scores each scribe across checks and exports a CSV. The app never edits the note. Work step by step, run the code as you go, and do not stop until every check in "Verify" passes.
 
 ## 1. Read first
 
@@ -39,8 +39,8 @@ Next.js (App Router, TypeScript), Tailwind CSS v4, lucide-react (strokeWidth 1.5
 ## 4. Load the visit
 
 - New check form: patient name, age and sex, visit date, reason for visit, who wrote the note (free text such as "Scribe A" or the AI scribe's name), the transcript and the note. Each can be pasted or uploaded; uploads must be .txt, .vtt, .json, .md or .markdown ("Use a text file"). Or click one of the 8 sample visits.
-- Transcript parsing (plain code): plain lines "Speaker (Role): text" or "Speaker: text"; WebVTT with <v Speaker> tags or "Speaker:" prefixes; or JSON [{speaker, role?, text}]. Consecutive lines from one speaker join into one turn. Roles: clinician, patient, family, interpreter, other (guess from "Dr.", "Patient", "Mom", "Interpreter"). Number turns T1, T2 ...
-- Note parsing: a line ending in ":" or a Markdown heading, or a known section name (HPI, ROS, PMH, Medications, Allergies, Exam, Assessment, Plan and their long forms), is a heading. An unknown all-caps line is a heading only if it has 2 to 5 words and no digits, so "NKDA" stays a note line. Every other non-empty line is a note line N1, N2 ... with its section; bullet markers are stripped.
+- Transcript parsing (plain code): plain lines "Speaker (Role): text" or "Speaker: text"; WebVTT with <v Speaker> tags or "Speaker:" prefixes; or JSON {turns: [{role or speaker, start?, text}]} (the Clinical Transcription Kit export; role is the label). Consecutive lines from one speaker join into one turn. Roles: clinician, patient, family, interpreter, other (guess from "Dr.", "Patient", "Mom", "Interpreter"). Number turns T1, T2 ...
+- Note parsing: a line ending in ":" or a Markdown heading, or a known section name (HPI, ROS, PMH, Medications, Allergies, Exam, Assessment, Plan and their long forms), is a heading. An unknown all-caps line is a heading only if it has 2 to 5 words and no digits, so "NKDA" stays a note line. Every line gets an id N1, N2 ... with its section; headings take an id too, marked as headings. Split each line into sentences and each list item into its own line (bullet markers stripped), without splitting on abbreviations (Dr., mg., b.i.d.) or decimals.
 
 ## 5. Read every fact
 
@@ -55,15 +55,17 @@ Next.js (App Router, TypeScript), Tailwind CSS v4, lucide-react (strokeWidth 1.5
 - Numbers: every number in the value, with ranges and blood pressures kept as their parts.
 - For each note fact, the candidates are the transcript facts with the same subject (prefer the exact key). Raise at most one conflict per note fact, in this order:
   - identity: the name, age or sex differs from what was said.
+  - no known allergies: the note says NKDA or no known allergies while the patient named an allergy in the visit = has or denies, high.
   - about: the note has the patient's when the visit had a family member's.
-  - side: compare only with sided candidates that agree on has or denies; skip when the note also has the same subject on the other side.
   - has or denies: compare only with candidates about the same thing (exact key, or one key contains the other and the inner key has 2+ words), on the same side. A past history item read as stopped in one and present in the other agrees. When none agree but a candidate on the other side does, report a side swap instead.
-  - corrected later: the note's numbers match an earlier turn but a later turn (higher T number) says a different value for the same thing.
-  - number or dose: the note's numbers are in none of the candidates' numbers or quotes, combined.
+  - side: compare only with sided candidates that agree on has or denies; skip when the note also has the same subject on the other side.
+  - corrected later (never for a vital sign or result: a home and an office reading can both be right): the note's numbers match an earlier turn but a later turn (higher T number) says a different value for the same thing.
+  - number or dose: the note's numbers are in none of the candidates' numbers, their quotes or the whole turns they were said in, combined.
   - duration: the note gives a duration ("3 days") and the same turn as a candidate gives a different one ("about ten days"), within half a day.
   - how often: doses per day differ.
+- Two conflicts with the same field, note line and turns are one flag.
 - Not said in the visit: a note fact with no candidate. Merge invented flags on the same subject key into one ("and 2 more lines").
-- Left out of the note: a transcript fact about the patient with no note fact on the same subject. Merge the ones from the same turn into one flag ("does not mention a, b or c").
+- Left out of the note: a transcript fact about the patient (or a family member's history or problem) with no note fact on the same subject; skip identity facts and uncertain facts other than plans. Merge the ones from the same turn into one flag ("does not mention a, b or c").
 - Every flag: id F1 ..., kind, severity, field (for conflicts), subject, note lines, turns, note facts and transcript facts, and one sentence of plain text that quotes the words ("The note says \"Positive Lachman test.\" (N13), but nothing about lachman test was said in the visit.").
 
 ## 7. Severity (plain code)
@@ -74,7 +76,7 @@ Next.js (App Router, TypeScript), Tailwind CSS v4, lucide-react (strokeWidth 1.5
 
 ## 8. Recheck every flag with M1
 
-- One call for up to 40 flags. For each flag show its note lines, the 4 note lines most like its subject, its turns and the turns next to them. When the transcript is 16,000 characters or less, invented flags also get the whole visit; when the note is 8,000 characters or less, missed flags also get the whole note. Print the whole visit and the whole note once at the top, then "FLAGS:", and say "whole note (above)" or "whole visit (above)" in each flag that has it.
+- One call for up to 40 flags. For each flag show its note lines plus the 2 most like its subject (5 for missed flags), and its turns with one either side plus the 5 most like its subject (2 for missed flags). When the transcript is 16,000 characters or less, invented flags also get the whole visit; when the note is 8,000 characters or less, missed flags also get the whole note. Print the whole visit and the whole note once at the top, then "FLAGS:", and say "whole note (above)" or "whole visit (above)" in each flag that has it.
 - System prompt: plain code matched words, so some flags are false. For each flag answer "real" or "not_real". A not_real answer needs "why": "covered" (missed flags: cite the note line that says it), "paraphrase" (invented or conflict flags: cite the turn that says the same thing), "from_chart" (invented vitals, results, past history or a known diagnosis taken from the record, with nothing said against it), "not_clinical" (missed flags: small talk). Rules: use only what is shown; a missed flag naming several things is covered only when every one is; same meaning, not same words, counts, even with a minor detail left out, but a different medicine, dose, how often, side, number or duration, or has versus denies, is real; a standard clinical name or abbreviation (BMP, hypertension, NKDA, dyspnea on exertion) is the same thing; the later of a corrected value counts; a family member's condition is not the patient's. "fix": for a real conflict the line rewritten; for a real invented flag the line with the invented part removed, or exactly "Remove this line."; for a real missed flag one sentence to add; else null. "reason" first, one or two sentences citing ids. Return {"reviews": [{flag, reason, verdict, why, turns, lines, fix}]}.
 
 ## 9. Check M1's answer and rewrite once
@@ -85,7 +87,7 @@ Plain code checks every review: one per flag and none twice; verdict and a reaso
 
 - A flag counts when it is open and not dismissed, or confirmed. Verdict: any high flag counting = "Fix before signing"; else any medium = "Check before signing"; else "Matches the visit". Also: note facts matched (note facts with no counting invented or conflict flag) out of all note facts, and the high, medium and low count of each kind.
 - Confirm or dismiss each open flag, with an optional note; dismissing a high flag needs a note (400 "Say why"). Undo restores it. Sign only when every open flag has a decision (409 "Decide every flag"). Any change after signing clears the signature. Running the check again keeps the decision on every flag that is still there (same kind, lines and turns), and keeps the signature only when nothing read has changed.
-- One run at a time per visit (409 when one is running). Show progress while it runs: reading the note, reading the visit, matching, rechecking.
+- One run at a time per visit (409 when one is running). Show progress while it runs: "Reading the note and the transcript: 2 of 4 parts done", "Matching the note to the visit", "Rechecking 9 flags".
 
 ## 11. Report and CSV
 
@@ -101,15 +103,15 @@ Plain code checks every review: one per flag and none twice; verdict and a reaso
 
 ## 13. Sample visits, answer keys and demo mode
 
-Write 8 synthetic visits in test-data/visits/<id>/ with visit.json (patient, date, reason, scribe), transcript.txt (25 to 30 natural turns with hesitations, a clinician, the patient and sometimes a family member), note.md (a normal clinic note: HPI, ROS, PMH, Medications, Allergies, Exam, Assessment, Plan) and expected.json {errors: [{id, kinds, fields?, match: [words], line?, about}], must_not_flag: [words]}:
-1. 01-blood-pressure-dose: lisinopril increased to 40 mg "still once a day", the note says twice daily; the patient's daily ibuprofen for back pain and the advice to use acetaminophen instead left out. must_not: metabolic panel, BMP, kidney.
+Write 8 synthetic visits in test-data/visits/<id>/ with visit.json (patient, date, reason, scribe), transcript.txt (18 to 30 natural turns with hesitations, a clinician, the patient and sometimes a family member), note.md (a normal clinic note: HPI, ROS, PMH, Medications, Allergies, Exam, Assessment, Plan) and expected.json {errors: [{id, kinds, fields?, match: [words], line?, about}], must_not_flag: [words]}:
+1. 01-blood-pressure-dose: lisinopril increased to 40 mg "still once a day", the note says twice daily; the patient's ibuprofen most days for back pain and the advice to use acetaminophen instead left out. must_not: metabolic panel, BMP, kidney.
 2. 02-knee-pain-side: "my left knee" throughout, the HPI says "right knee pain" (exam says left); a "Positive Lachman test." no one did. The patient says "the right one is fine".
 3. 03-sinusitis-allergy: "penicillin, I broke out in hives", the note says NKDA; "about ten days", the note says "for 3 days".
 4. 04-shortness-of-breath: "no chest pain", the note says reports chest pain; "come back in two weeks" left out. The assessment says "concerning for heart failure".
 5. 05-diabetes-corrected-dose: "metformin 500 twice a day ... no, it's 1000 now", the note keeps 500; the mother's breast cancer under the patient's PMH.
 6. 06-cough-wrong-age: a 54-year-old written as 45; "Smokes 1 pack per day for 20 years" when no one discussed smoking.
-7. 07-asthma-clean: a correct note full of abbreviations (SOB, PRN, HEENT, RRR, CTAB).
-8. 08-child-ear-clean: a correct note for a 6-year-old where the mother does most of the talking.
+7. 07-asthma-clean: a correct note full of abbreviations (SOB, CP, PRN, BID, NKDA, f/u).
+8. 08-child-ear-clean: a correct note for a 6-year-old where the mother answers for her son.
 Demo mode (no SULLY_API_KEY): the samples replay demo-results.json ({chunks: {chunk key: Text to JSON answer}, reviews: {review key: M1 answer}}, where the review key is the first 16 hex of sha256 over each flag's "id:kind:field:lines+:turns+" joined by "|"). A banner says "Demo mode: add your Sully keys in .env.local". A visit that is not a sample fails in demo mode with "Demo mode checks only the sample visits".
 
 ## 14. Design
@@ -124,7 +126,7 @@ Warm parchment, quiet and editorial. Colors: ink #28262a, graphite #4a4a4c, whit
   - It logs in, reuses each sample already loaded or loads it, runs the check and polls until done (--fresh loads it again and reads it with nothing cached).
   - A planted error is caught when a flag that stands fits it: the kind is one of its kinds, the field one of its fields (for conflicts), one of its match words is in the flag's subject or note lines, and, when the key gives a line, the flag sits on that line. A false alarm is a standing high or medium flag that fits no planted error. A must-not word in a standing flag's subject fails the visit. Low flags that fit nothing are counted, not failed.
   - A second M1 call (the judge: temperature 0, JSON, "User-Agent: curl/8.0") reads the patient, the whole transcript and each standing fix (except "Remove this line.") and says whether each is supported.
-  - A visit passes with every error caught, no false alarm and no must-not flag. Report cost (Text to JSON count x $0.05 plus M1 tokens) and time per visit and write eval/RESULTS.md. Add --only, --no-judge, --fresh and --record-demo.
+  - A visit passes with every error caught, no false alarm, no must-not flag and no fix the judge finds unsupported. Report cost (Text to JSON count x $0.05 plus M1 tokens) and time per visit and write eval/RESULTS.md. Add --only, --no-judge, --fresh and --record-demo.
   - Iterate on the schema, terms.json, the matching rules and the prompt until all 8 pass, then run it with --fresh twice more. Fix causes, not the answer key: a Text to JSON read changes from run to run.
 - Security: logged out gets 401 and a redirect; a second provider gets 404 for the first provider's check; the admin gets 403 on any change; two runs at once give one 409; an id like ../accounts gets 404; an upload that is not a text file is refused.
 - In development, Next.js may keep running old code and old config after you edit lib or config files; restart the dev server before re-testing a run.

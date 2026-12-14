@@ -24,16 +24,6 @@
     },
     {
      "line": "N2",
-     "kind": "identity",
-     "subject": "sex",
-     "value": "male",
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "45-year-old man"
-    },
-    {
-     "line": "N2",
      "kind": "symptom",
      "subject": "cough",
      "value": "3 weeks",
@@ -56,7 +46,7 @@
      "line": "N3",
      "kind": "symptom",
      "subject": "sputum",
-     "value": "clear, morning",
+     "value": "clear morning sputum",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -90,7 +80,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "Denies fever, night sweats and weight loss"
+     "quote": "night sweats"
     },
     {
      "line": "N5",
@@ -100,7 +90,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "Denies fever, night sweats and weight loss"
+     "quote": "weight loss"
     },
     {
      "line": "N6",
@@ -216,11 +206,21 @@
      "line": "N18",
      "kind": "plan",
      "subject": "follow-up visit",
-     "value": "if cough lasts 3 more weeks, or for hemoptysis or shortness of breath",
+     "value": "in 3 more weeks",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Return if the cough lasts 3 more weeks, or for hemoptysis or shortness of breath"
+     "quote": "Return if the cough lasts 3 more weeks"
+    },
+    {
+     "line": "N18",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "for hemoptysis or shortness of breath",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "for hemoptysis or shortness of breath"
     }
    ]
   },
@@ -234,7 +234,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "March 3rd, 1972. I'm 54."
+     "quote": "I'm 54."
     },
     {
      "line": "T4",
@@ -247,20 +247,10 @@
      "quote": "A cough that won't go away. About three weeks now."
     },
     {
-     "line": "T4",
-     "kind": "history",
-     "subject": "cold",
-     "value": null,
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "It started with a cold."
-    },
-    {
      "line": "T6",
      "kind": "symptom",
-     "subject": "sputum",
-     "value": "clear mucus in the morning",
+     "subject": "clear mucus",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -269,7 +259,7 @@
     {
      "line": "T6",
      "kind": "symptom",
-     "subject": "hemoptysis",
+     "subject": "coughing up blood",
      "value": null,
      "side": null,
      "status": "absent",
@@ -310,7 +300,7 @@
      "line": "T10",
      "kind": "symptom",
      "subject": "wheezing",
-     "value": "at night sometimes",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -329,7 +319,7 @@
     {
      "line": "T12",
      "kind": "symptom",
-     "subject": "acid reflux",
+     "subject": "acid in throat",
      "value": null,
      "side": null,
      "status": "absent",
@@ -339,7 +329,7 @@
     {
      "line": "T13",
      "kind": "vital",
-     "subject": "oxygen saturation",
+     "subject": "oxygen",
      "value": "98 percent",
      "side": null,
      "status": "present",
@@ -359,37 +349,37 @@
     {
      "line": "T13",
      "kind": "exam",
-     "subject": "lung exam",
-     "value": "scattered wheezes",
+     "subject": "scattered wheezes",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Some scattered wheezes"
+     "quote": "Some scattered wheezes, no crackles."
     },
     {
      "line": "T13",
      "kind": "exam",
-     "subject": "lung exam",
-     "value": "no crackles",
+     "subject": "crackles",
+     "value": null,
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "no crackles"
+     "quote": "no crackles."
     },
     {
      "line": "T13",
      "kind": "exam",
-     "subject": "throat exam",
-     "value": "normal",
+     "subject": "throat",
+     "value": null,
      "side": null,
-     "status": "absent",
+     "status": "present",
      "about": "patient",
      "quote": "Throat looks normal."
     },
     {
      "line": "T15",
-     "kind": "problem",
-     "subject": "pneumonia",
+     "kind": "exam",
+     "subject": "pneumonia signs",
      "value": null,
      "side": null,
      "status": "absent",
@@ -418,7 +408,17 @@
     },
     {
      "line": "T17",
-     "kind": "plan",
+     "kind": "problem",
+     "subject": "airway irritation",
+     "value": null,
+     "side": null,
+     "status": "uncertain",
+     "about": "patient",
+     "quote": "with some airway irritation."
+    },
+    {
+     "line": "T17",
+     "kind": "medication",
      "subject": "benzonatate",
      "value": "100 mg three times a day as needed",
      "side": null,
@@ -440,11 +440,11 @@
   }
  },
  "reviews": {
-  "a77f8d35cb40820a": {
+  "4506fe9baa47d300": {
    "reviews": [
     {
      "flag": "F1",
-     "reason": "The patient states he is 54 in T2, but the note says 45 in N2.",
+     "reason": "The patient states he is 54 in T2, but the note says 45 in N2. This is a direct conflict in age.",
      "verdict": "real",
      "why": null,
      "turns": [
@@ -457,20 +457,33 @@
     },
     {
      "flag": "F2",
-     "reason": "T13 says 'Throat looks normal,' which is the same as N12 'Oropharynx normal' \u2014 a standard clinical paraphrase.",
+     "reason": "The patient says in T4 'It started with a cold,' which the note captures as 'started after a cold.' The flag is a false match.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
-      "T13"
+      "T4"
      ],
      "lines": [
-      "N12"
+      "N2"
      ],
      "fix": null
     },
     {
      "flag": "F3",
-     "reason": "Nothing in the visit conversation mentions smoking, yet N8 states a specific smoking history.",
+     "reason": "The patient says 'Some clear mucus in the morning' in T6, which the note records as 'Productive of clear morning sputum.' Sputum is the standard clinical term for mucus coughed up. The flag is a false match.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T6"
+     ],
+     "lines": [
+      "N3"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F4",
+     "reason": "Nothing in the shown visit conversation mentions smoking at all. The note's smoking history is not supported by any turn.",
      "verdict": "real",
      "why": null,
      "turns": [],
@@ -480,21 +493,21 @@
      "fix": "Remove this line."
     },
     {
-     "flag": "F4",
-     "reason": "T13 explicitly says 'no crackles,' so N11's mention of no crackles is supported by the visit.",
+     "flag": "F5",
+     "reason": "The patient says 'Some clear mucus in the morning' in T6, and the note covers this with 'Productive of clear morning sputum' in N3. The flag is a false match.",
      "verdict": "not_real",
-     "why": "paraphrase",
+     "why": "covered",
      "turns": [
-      "T13"
+      "T6"
      ],
      "lines": [
-      "N11"
+      "N3"
      ],
      "fix": null
     },
     {
-     "flag": "F5",
-     "reason": "N11 records 'Scattered expiratory wheezes, no crackles,' which covers the lung exam findings from T13.",
+     "flag": "F6",
+     "reason": "The clinician says 'Some scattered wheezes, no crackles' in T13, and the note covers this in N11: 'Scattered expiratory wheezes, no crackles.' The flag is a false match.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -506,15 +519,31 @@
      "fix": null
     },
     {
-     "flag": "F6",
-     "reason": "T15 includes 'I don't hear signs of pneumonia,' which is a reassuring clinical statement made during the visit and not captured in the note.",
-     "verdict": "real",
-     "why": null,
+     "flag": "F7",
+     "reason": "The patient says 'No blood' in T6, which the note records as 'No hemoptysis' in N4. Hemoptysis is the standard clinical term for coughing up blood. The flag is a false match.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T6"
+     ],
+     "lines": [
+      "N4"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F8",
+     "reason": "The clinician's statement 'I don't hear signs of pneumonia' in T15 is clinical reasoning that supports the assessment and plan already documented. The note captures the post-viral cough assessment in N14 and the chest X-ray plan in N16; the absence of pneumonia signs is implicit in the assessment of post-viral cough and not a required standalone element.",
+     "verdict": "not_real",
+     "why": "not_clinical",
      "turns": [
       "T15"
      ],
-     "lines": [],
-     "fix": "No signs of pneumonia on exam."
+     "lines": [
+      "N14",
+      "N16"
+     ],
+     "fix": null
     }
    ]
   }

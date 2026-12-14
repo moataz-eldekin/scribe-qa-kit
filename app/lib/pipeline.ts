@@ -123,7 +123,7 @@ export async function runRead(id: string, hooks: RunHooks = {}): Promise<Visit |
     await updateVisit(id, (v) => void (v.read.progress = "Matching the note to the visit"));
     const fresh = (await getVisit(id))!;
     const facts = buildFacts(fresh, chunks.map((c) => ({ side: c.side, raw: cache[c.key] })));
-    const { flags, matches } = buildFlags(fresh, facts, fresh.lines);
+    const { flags, matches } = buildFlags(fresh, facts, fresh.lines, fresh.turns);
 
     // M1: recheck the flags (the first RECHECK_LIMIT, most severe first).
     const ask = flags.slice(0, RECHECK_LIMIT);

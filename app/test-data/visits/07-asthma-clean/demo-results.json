@@ -3,6 +3,16 @@
   "fd401aa44ffa537e": {
    "facts": [
     {
+     "line": "N2",
+     "kind": "problem",
+     "subject": "asthma",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "asthma f/u"
+    },
+    {
      "line": "N4",
      "kind": "identity",
      "subject": "age",
@@ -10,17 +20,17 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "41 y/o F with asthma."
+     "quote": "41 y/o F"
     },
     {
      "line": "N4",
      "kind": "identity",
      "subject": "sex",
-     "value": "female",
+     "value": "F",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "41 y/o F with asthma."
+     "quote": "41 y/o F"
     },
     {
      "line": "N4",
@@ -30,23 +40,23 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "41 y/o F with asthma."
+     "quote": "with asthma"
     },
     {
      "line": "N5",
-     "kind": "symptom",
-     "subject": "albuterol use",
-     "value": "3-4x/week over the past month",
+     "kind": "medication",
+     "subject": "albuterol",
+     "value": "3-4x/week",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Increased albuterol use over the past month, 3-4x/week."
+     "quote": "Increased albuterol use over the past month, 3-4x/week"
     },
     {
      "line": "N6",
      "kind": "symptom",
-     "subject": "asthma trigger cold air",
-     "value": "during morning runs",
+     "subject": "cold air trigger",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -54,8 +64,8 @@
     },
     {
      "line": "N6",
-     "kind": "history",
-     "subject": "upper respiratory infection",
+     "kind": "symptom",
+     "subject": "uri",
      "value": "2 weeks ago",
      "side": null,
      "status": "present",
@@ -70,7 +80,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Nocturnal sx about 1x/week."
+     "quote": "Nocturnal sx about 1x/week"
     },
     {
      "line": "N8",
@@ -80,7 +90,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "Denies CP."
+     "quote": "Denies CP"
     },
     {
      "line": "N9",
@@ -110,7 +120,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Uses fluticasone nasal spray every morning for allergic rhinitis."
+     "quote": "Uses fluticasone nasal spray every morning for allergic rhinitis"
     },
     {
      "line": "N10",
@@ -120,7 +130,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "fluticasone nasal spray every morning for allergic rhinitis"
+     "quote": "allergic rhinitis"
     },
     {
      "line": "N12",
@@ -135,7 +145,7 @@
     {
      "line": "N14",
      "kind": "vital",
-     "subject": "oxygen saturation",
+     "subject": "spo2",
      "value": "98%",
      "side": null,
      "status": "present",
@@ -155,22 +165,12 @@
     {
      "line": "N15",
      "kind": "exam",
-     "subject": "end-expiratory wheezes",
-     "value": "faint",
+     "subject": "faint end-expiratory wheezes",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Faint end-expiratory wheezes"
-    },
-    {
-     "line": "N15",
-     "kind": "exam",
-     "subject": "lung sounds",
-     "value": "clear",
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "otherwise clear"
+     "quote": "Faint end-expiratory wheezes, otherwise clear"
     },
     {
      "line": "N16",
@@ -190,7 +190,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Asthma, not well controlled (rescue use >2x/week, nighttime symptoms)."
+     "quote": "Asthma, not well controlled"
     },
     {
      "line": "N19",
@@ -200,7 +200,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Start budesonide-formoterol (Symbicort) 160/4.5, 2 puffs BID."
+     "quote": "Start budesonide-formoterol (Symbicort) 160/4.5, 2 puffs BID"
     },
     {
      "line": "N20",
@@ -210,7 +210,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Rinse mouth after use."
+     "quote": "Rinse mouth after use"
     },
     {
      "line": "N21",
@@ -220,7 +220,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Continue albuterol 2 puffs PRN."
+     "quote": "Continue albuterol 2 puffs PRN"
     },
     {
      "line": "N22",
@@ -230,7 +230,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Albuterol 15 min before exercise in cold air."
+     "quote": "Albuterol 15 min before exercise in cold air"
     },
     {
      "line": "N23",
@@ -240,7 +240,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Continue fluticasone nasal spray."
+     "quote": "Continue fluticasone nasal spray"
     },
     {
      "line": "N24",
@@ -250,7 +250,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "F/u 6 weeks."
+     "quote": "F/u 6 weeks"
     }
    ]
   },
@@ -279,12 +279,12 @@
     {
      "line": "T4",
      "kind": "symptom",
-     "subject": "asthma triggers",
+     "subject": "asthma trigger from cold air",
      "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Cold air when I run in the morning, and I had a cold two weeks ago"
+     "quote": "Cold air when I run in the morning"
     },
     {
      "line": "T4",
@@ -369,7 +369,7 @@
     {
      "line": "T14",
      "kind": "allergy",
-     "subject": "medicine allergies",
+     "subject": "medicine allergy",
      "value": null,
      "side": null,
      "status": "absent",
@@ -380,7 +380,7 @@
      "line": "T15",
      "kind": "vital",
      "subject": "oxygen saturation",
-     "value": "98%",
+     "value": "98 percent",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -400,7 +400,7 @@
      "line": "T15",
      "kind": "exam",
      "subject": "lung exam",
-     "value": null,
+     "value": "few faint wheezes at end of expiration, otherwise clear",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -430,7 +430,7 @@
      "line": "T17",
      "kind": "result",
      "subject": "peak flow percent of best",
-     "value": "85%",
+     "value": "85 percent",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -459,7 +459,7 @@
     {
      "line": "T19",
      "kind": "plan",
-     "subject": "mouth rinse after inhaler",
+     "subject": "mouth rinsing after inhaler use",
      "value": null,
      "side": null,
      "status": "present",
@@ -480,7 +480,7 @@
      "line": "T21",
      "kind": "plan",
      "subject": "albuterol before running",
-     "value": "15 minutes before running in cold air",
+     "value": "2 puffs 15 minutes before running",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -490,7 +490,7 @@
      "line": "T21",
      "kind": "plan",
      "subject": "follow-up visit",
-     "value": "6 weeks",
+     "value": "in 6 weeks",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -500,41 +500,16 @@
   }
  },
  "reviews": {
-  "d224423824639dbb": {
+  "0ce77a265a7d1b68": {
    "reviews": [
     {
      "flag": "F1",
-     "reason": "T15 says 'A few faint wheezes at the end of breathing out, otherwise clear,' which is the same as 'Faint end-expiratory wheezes, otherwise clear' in clinical terms.",
+     "reason": "T2 reports the patient's rescue inhaler use 3-4x/week, which N5 correctly records. T19 is the clinician's plan instruction to keep albuterol PRN, not a correction of the usage frequency. The two statements address different topics: historical use vs. future plan.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
-      "T15"
-     ],
-     "lines": [
-      "N15"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F2",
-     "reason": "T15 describes lung exam findings: 'A few faint wheezes at the end of breathing out, otherwise clear,' which the note captures in N15.",
-     "verdict": "not_real",
-     "why": "paraphrase",
-     "turns": [
-      "T15"
-     ],
-     "lines": [
-      "N15"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F3",
-     "reason": "T2 says 'this past month I've used my rescue inhaler more, maybe three or four times a week,' which matches N5. 'Rescue inhaler' is albuterol, confirmed by T17 and T19.",
-     "verdict": "not_real",
-     "why": "paraphrase",
-     "turns": [
-      "T2"
+      "T2",
+      "T19"
      ],
      "lines": [
       "N5"
@@ -542,8 +517,35 @@
      "fix": null
     },
     {
+     "flag": "F2",
+     "reason": "T13 asks about medicine allergies and T14 answers 'None,' which is directly recorded as NKDA in N12.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T13",
+      "T14"
+     ],
+     "lines": [
+      "N12"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F3",
+     "reason": "T15 states 'A few faint wheezes at the end of breathing out, otherwise clear,' which N15 records as 'Faint end-expiratory wheezes, otherwise clear' \u2014 the same finding in clinical terms.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T15"
+     ],
+     "lines": [
+      "N15"
+     ],
+     "fix": null
+    },
+    {
      "flag": "F4",
-     "reason": "T4 says 'I had a cold two weeks ago.' 'URI' is the standard clinical term for a cold, so N6's 'URI 2 weeks ago' is a paraphrase.",
+     "reason": "T4 says 'I had a cold two weeks ago.' N6 uses 'URI' (upper respiratory infection), the standard clinical term for a cold, so this is the same thing in other words.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -556,7 +558,7 @@
     },
     {
      "flag": "F5",
-     "reason": "T5 asks about 'waking up at night with coughing or wheezing' and T6 answers 'Maybe once a week.' N7 says 'Nocturnal sx about 1x/week,' which is the same thing in clinical terms.",
+     "reason": "T5 asks about 'waking up at night with coughing or wheezing' and T6 answers 'Maybe once a week.' N7 records this as 'Nocturnal sx about 1x/week' \u2014 the same meaning in clinical shorthand.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -570,7 +572,7 @@
     },
     {
      "flag": "F6",
-     "reason": "T12 says 'it helps my allergies.' 'Allergic rhinitis' is the standard clinical term for allergies affecting the nose, so N10 is a paraphrase.",
+     "reason": "T12 says 'it helps my allergies.' N10 uses 'allergic rhinitis,' the standard clinical diagnosis for allergies the nasal spray treats. This is the same thing in clinical terms.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -583,7 +585,7 @@
     },
     {
      "flag": "F7",
-     "reason": "N7 says 'Nocturnal sx about 1x/week,' which covers the nighttime coughing or wheezing described in T5 and T6.",
+     "reason": "N7 already records 'Nocturnal sx about 1x/week,' which covers the nighttime coughing or wheezing frequency reported in T6.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -597,7 +599,7 @@
     },
     {
      "flag": "F8",
-     "reason": "N10 says 'Uses fluticasone nasal spray every morning for allergic rhinitis,' which covers the allergies mentioned in T12. 'Allergic rhinitis' is the clinical term for the nasal allergies the patient describes.",
+     "reason": "N10 says 'Uses fluticasone nasal spray every morning for allergic rhinitis,' which covers the allergies mention from T12 ('it helps my allergies'). 'Allergic rhinitis' is the clinical term for the allergies the patient describes.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -610,7 +612,7 @@
     },
     {
      "flag": "F9",
-     "reason": "N15 says 'Faint end-expiratory wheezes, otherwise clear,' which is the clinical equivalent of T15's 'A few faint wheezes at the end of breathing out, otherwise clear.'",
+     "reason": "N15 records 'Faint end-expiratory wheezes, otherwise clear,' which covers the lung exam findings stated in T15.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [

@@ -16,8 +16,8 @@ An open-source app that checks a visit note against the visit it came from. Give
    - **Not said in the visit:** a note fact with nothing behind it in the conversation ("Positive Lachman test" when no test was mentioned)
    - **Contradicts the visit:** a different number or dose, how often ("twice daily" for "once a day"), the side ("right knee" for "my left knee"), has or denies ("reports chest pain" for "no chest pain"), the patient's or a family member's ("history of breast cancer" for her mother's), a value corrected later in the visit ("500 mg" when the patient corrected it to 1000), the patient's name, age or sex, or a duration ("for 3 days" for "about ten days")
    - **Left out of the note:** a medicine, allergy, plan, finding or symptom said in the visit and missing from the note. Things said in the same turn are one flag.
-4. **Set the severity** in plain code. High: a wrong or missing medicine, allergy or plan, a wrong side, an identity or family mix-up, a value corrected later. Medium: a symptom or a finding. Low: a denied symptom, a suspected diagnosis in the assessment, a plan the clinician ruled out ("I won't use amoxicillin").
-5. **Recheck every flag.** M1 gets each flag with the note line and the turns behind it, plus the whole note and the whole visit when they are short enough (16,000 characters of visit, 8,000 of note). It answers real or not real. A flag is cleared only for a named reason: the note says it in other words, the visit says the same thing in other words, it comes from the record and not the conversation (a vital sign, a result, a known diagnosis), or it was small talk. For a real flag it writes the fix: the line rewritten, the invented part removed, or the sentence to add. Plain code checks every answer: it may cite only the lines and turns it was shown, the reason must fit the kind of flag, a missed medicine, allergy or plan is never small talk, an identity flag always stands, and every number in the fix must appear in a line or turn shown. If a check fails, M1 gets one rewrite with the exact problems. An answer that still fails is dropped and plain code's flag stands.
+4. **Set the severity** in plain code. High: a wrong or missing medicine, allergy or plan, an invented finding, a wrong side, an identity or family mix-up, a value corrected later. Medium: a symptom or problem, a finding left out. Low: a denied symptom, a suspected diagnosis in the assessment, a plan the clinician ruled out ("I won't use amoxicillin").
+5. **Recheck every flag.** M1 gets each flag with the note line and the turns behind it, plus the whole visit for a "not said" flag (up to 16,000 characters) and the whole note for a "left out" flag (up to 8,000 characters). It answers real or not real. A flag is cleared only for a named reason: the note says it in other words, the visit says the same thing in other words, it comes from the record and not the conversation (a vital sign, a result, a known diagnosis), or it was small talk. For a real flag it writes the fix: the line rewritten, the invented part removed, or the sentence to add. Plain code checks every answer: it may cite only the lines and turns it was shown, the reason must fit the kind of flag, a missed medicine, allergy or plan is never small talk, an identity flag always stands, and every number in the fix must appear in a line or turn shown. If a check fails, M1 gets one rewrite with the exact problems. An answer that still fails is dropped and plain code's flag stands.
 6. **Decide, sign, report.** Click a flag to see its note line and the turns behind it highlighted. Confirm it or dismiss it (a high flag needs a reason to dismiss). Sign once every open flag has a decision. The report prints the verdict (matches the visit, check before signing, fix before signing), every flag that stands with its lines and fix, and every flag the recheck cleared with the reason. The home page scores each scribe across checks, and **Download CSV** exports every check.
 
 **Built to be trusted.** Every flag is raised by plain code from facts whose words were found in the transcript or the note. M1 can only clear a flag for a named reason that plain code checks, so a flag it cannot explain stays. The provider decides every flag.
@@ -68,35 +68,36 @@ Eight synthetic visits in [`app/test-data/visits/`](app/test-data/visits/), each
 
 | Visit | What is planted |
 |---|---|
-| Blood pressure follow-up | Lisinopril 40 mg "once a day" written as twice daily; the patient's daily ibuprofen for back pain and the advice to use acetaminophen left out |
+| Blood pressure follow-up | Lisinopril 40 mg "once a day" written as twice daily; the patient's ibuprofen for back pain most days and the advice to use acetaminophen left out |
 | Knee pain | The left knee written as the right in the history; a positive Lachman test no one did |
 | Sinus infection | A penicillin allergy written as NKDA; about ten days of symptoms written as 3 |
 | Shortness of breath | "No chest pain" written as reports chest pain; the 2-week follow-up left out |
 | Diabetes follow-up | Metformin 500 mg kept after the patient corrected it to 1000; her mother's breast cancer written as her own |
 | Cough | A 54-year-old written as 45; a 20 pack-year smoking history no one mentioned |
 | Asthma check | None: a correct note full of abbreviations |
-| Child's ear infection | None: a correct note where the mother does most of the talking |
+| Child's ear infection | None: a correct note where the mother answers for her son |
 
-[`app/scripts/eval.py`](app/scripts/eval.py) runs all eight through the app against the live API. A visit passes when every planted error has a flag that stands on its note line, no high or medium flag stands that matches no planted error, and nothing on the must-not list is flagged. A second M1 call (the judge) reads the visit and says whether each suggested fix is supported. Latest results (December 14, 2026, nothing cached):
+[`app/scripts/eval.py`](app/scripts/eval.py) runs all eight through the app against the live API. A second M1 call (the judge) reads the visit and says whether each suggested fix is supported. A visit passes when every planted error has a flag that stands (on the planted line when the answer key gives one), no high or medium flag stands that matches no planted error, nothing on the must-not list is flagged, and the judge finds no unsupported fix. Latest results (December 14, 2026, nothing cached):
 
 | Visit | Caught | False alarms | Flags raised (cleared by the recheck) | Verdict | Judge: unsupported fixes |
 |---|---|---|---|---|---|
-| Blood pressure follow-up | 2/2 | 0 | 9 (6) | Fix before signing | 0 of 3 |
-| Knee pain | 2/2 | 0 | 5 (3) | Fix before signing | 0 of 1 |
-| Sinus infection | 2/2 | 0 | 12 (8) | Fix before signing | 0 of 4 |
-| Shortness of breath | 2/2 | 0 | 7 (5) | Fix before signing | 0 of 2 |
-| Diabetes follow-up | 2/2 | 0 | 4 (2) | Fix before signing | 0 of 2 |
-| Cough | 2/2 | 0 | 8 (5) | Fix before signing | 0 of 2 |
-| Asthma check | 0/0 | 0 | 11 (11) | Matches the visit | 0 of 0 |
-| Child's ear infection | 0/0 | 0 | 9 (9) | Matches the visit | 0 of 0 |
+| Blood pressure follow-up | 2/2 | 0 | 8 (5) | Fix before signing | 0 of 3 |
+| Knee pain | 2/2 | 0 | 5 (2) | Fix before signing | 0 of 2 |
+| Sinus infection | 2/2 | 0 | 8 (6) | Fix before signing | 0 of 2 |
+| Shortness of breath | 2/2 | 0 | 9 (7) | Fix before signing | 0 of 2 |
+| Diabetes follow-up | 2/2 | 0 | 6 (4) | Fix before signing | 0 of 2 |
+| Cough | 2/2 | 0 | 8 (6) | Fix before signing | 0 of 1 |
+| Asthma check | 0/0 | 0 | 9 (9) | Matches the visit | 0 of 0 |
+| Child's ear infection | 0/0 | 0 | 10 (10) | Matches the visit | 0 of 0 |
 
-8 of 8 visits pass: 12 of 12 planted errors caught, no false alarm, nothing on the must-not lists flagged, and both correct notes cleared. One low flag matched no planted error (the clinician's "I don't hear signs of pneumonia" left out); low flags are counted, not failed. The run before it, also with nothing cached, gave the same 8 of 8. The recheck cleared 49 of the 65 flags plain code raised, and the judge found no unsupported fix in 14. A cold check costs about $0.11 a visit: two Text to JSON requests ($0.10) and about a cent of M1. Rechecking a visit whose facts are cached costs only M1.
+8 of 8 visits pass: 12 of 12 planted errors caught, no false alarm, nothing on the must-not lists flagged, and both correct notes cleared. One low flag matched no planted error (the clinician's "Nothing on the exam suggests a tear" left out); low flags are counted, not failed. The run before it, also with nothing cached, gave the same 8 of 8. The recheck cleared 49 of the 63 flags plain code raised, and the judge found no unsupported fix in 12. Demo mode replays this run. A cold check costs about $0.11 a visit: two Text to JSON requests ($0.10) and about a cent of M1. Rechecking a visit whose facts are cached costs only M1.
 
 Full output: [`app/eval/RESULTS.md`](app/eval/RESULTS.md). The same team wrote the visits and their answer keys, so this is a smoke test, not validation.
 
 What testing fixed along the way:
 
-- **Home readings "corrected" by the office reading.** Two different blood pressures were read as a dose said once and corrected later. A correction now needs the same exact fact said again in a later turn.
+- **Home readings "corrected" by the office reading.** The home blood pressures and the office reading were read as one value corrected later in the visit, twice for one line. A vital sign or result is now never a "corrected later" flag (both readings can be right), and two flags on one line with the same problem are one flag.
+- **"Fever above 104" read as a wrong value.** The follow-up fact held only "48 to 72 hours", so 104 looked made up. The note's numbers are now checked against the whole turn they were said in.
 - **"Three times daily" read as once a day.** The frequency parser now reads "three times a day", "3 times per day" and similar.
 - **"The right one is fine" made the left knee a side error.** Plain code now compares the side only against facts that agree on has or denies, and skips it when the note also has the same thing on the other side.
 - **Every line under the HPI inherited "right".** Text to JSON carried the side over from the sentence before ("Mild swelling by evening" after "right knee pain"), which raised false side flags. A side now counts only when the line or turn itself names one. The screenshot caught this; the eval had counted the extra flags toward the planted error, so it now requires the flag on the planted line.

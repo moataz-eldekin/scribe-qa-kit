@@ -3,16 +3,6 @@
   "621476e8e2ec0cce": {
    "facts": [
     {
-     "line": "N2",
-     "kind": "problem",
-     "subject": "blood pressure follow-up",
-     "value": null,
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "Blood pressure follow-up."
-    },
-    {
      "line": "N4",
      "kind": "identity",
      "subject": "name",
@@ -30,7 +20,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Robert Chen is a 61-year-old man"
+     "quote": "61-year-old man"
     },
     {
      "line": "N4",
@@ -40,7 +30,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Robert Chen is a 61-year-old man"
+     "quote": "61-year-old man"
     },
     {
      "line": "N4",
@@ -55,7 +45,7 @@
     {
      "line": "N5",
      "kind": "vital",
-     "subject": "home blood pressure",
+     "subject": "blood pressure",
      "value": "140s/90s",
      "side": null,
      "status": "present",
@@ -65,7 +55,7 @@
     {
      "line": "N5",
      "kind": "vital",
-     "subject": "home blood pressure",
+     "subject": "blood pressure",
      "value": "150 systolic",
      "side": null,
      "status": "present",
@@ -80,7 +70,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "He takes lisinopril 20 mg once daily with no missed doses."
+     "quote": "lisinopril 20 mg once daily with no missed doses"
     },
     {
      "line": "N7",
@@ -90,7 +80,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+     "quote": "He denies cough"
     },
     {
      "line": "N7",
@@ -100,7 +90,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+     "quote": "dizziness"
     },
     {
      "line": "N7",
@@ -110,7 +100,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+     "quote": "headache"
     },
     {
      "line": "N7",
@@ -120,7 +110,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+     "quote": "chest pain"
     },
     {
      "line": "N7",
@@ -130,7 +120,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "He denies cough, dizziness, headache, chest pain and shortness of breath."
+     "quote": "shortness of breath"
     },
     {
      "line": "N9",
@@ -150,7 +140,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "BP 148/92, pulse 76."
+     "quote": "BP 148/92"
     },
     {
      "line": "N11",
@@ -160,7 +150,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "BP 148/92, pulse 76."
+     "quote": "pulse 76"
     },
     {
      "line": "N12",
@@ -170,17 +160,17 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Heart regular rate and rhythm, no murmur."
+     "quote": "Heart regular rate and rhythm"
     },
     {
      "line": "N12",
      "kind": "exam",
-     "subject": "heart murmur",
+     "subject": "murmur",
      "value": null,
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "Heart regular rate and rhythm, no murmur."
+     "quote": "no murmur"
     },
     {
      "line": "N13",
@@ -190,7 +180,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Lungs clear to auscultation."
+     "quote": "Lungs clear to auscultation"
     },
     {
      "line": "N14",
@@ -200,7 +190,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No ankle edema."
+     "quote": "No ankle edema"
     },
     {
      "line": "N16",
@@ -210,7 +200,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Hypertension, not at goal."
+     "quote": "Hypertension, not at goal"
     },
     {
      "line": "N17",
@@ -220,7 +210,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Increase lisinopril to 40 mg twice daily."
+     "quote": "Increase lisinopril to 40 mg twice daily"
     },
     {
      "line": "N18",
@@ -240,7 +230,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No fasting needed."
+     "quote": "No fasting needed"
     },
     {
      "line": "N20",
@@ -250,7 +240,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Continue home blood pressure checks."
+     "quote": "Continue home blood pressure checks"
     },
     {
      "line": "N21",
@@ -260,21 +250,31 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Follow-up visit in 4 weeks."
+     "quote": "Follow-up visit in 4 weeks"
     }
    ]
   },
   "9a7b8584bfeaae31": {
    "facts": [
     {
+     "line": "T2",
+     "kind": "social",
+     "subject": "home blood pressure monitoring",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I've been checking my blood pressure at home"
+    },
+    {
      "line": "T4",
      "kind": "vital",
-     "subject": "blood pressure",
+     "subject": "home blood pressure",
      "value": "140s-150/90",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Mostly in the 140s on top, sometimes 150. The bottom number is usually around 90."
+     "quote": "Mostly in the 140s on top, sometimes 150. The bottom number is usually around 90"
     },
     {
      "line": "T6",
@@ -284,7 +284,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Yes, the 20 milligram, once a day in the morning. I haven't missed any."
+     "quote": "the 20 milligram, once a day in the morning"
     },
     {
      "line": "T8",
@@ -294,7 +294,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No cough."
+     "quote": "No cough"
     },
     {
      "line": "T8",
@@ -304,7 +304,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No dizziness."
+     "quote": "No dizziness"
     },
     {
      "line": "T10",
@@ -314,7 +314,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No, none of that."
+     "quote": "No, none of that"
     },
     {
      "line": "T10",
@@ -324,7 +324,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No, none of that."
+     "quote": "No, none of that"
     },
     {
      "line": "T10",
@@ -334,17 +334,17 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No, none of that."
+     "quote": "No, none of that"
     },
     {
      "line": "T12",
      "kind": "medication",
      "subject": "ibuprofen",
-     "value": "600 mg most days, maybe five days a week",
+     "value": "600 mg most days, about 5 days a week",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Just ibuprofen for my back. Usually 600 milligrams, most days, maybe five days a week."
+     "quote": "Just ibuprofen for my back. Usually 600 milligrams, most days, maybe five days a week"
     },
     {
      "line": "T12",
@@ -354,7 +354,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Just ibuprofen for my back."
+     "quote": "ibuprofen for my back"
     },
     {
      "line": "T15",
@@ -374,17 +374,27 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "your pulse is 76."
+     "quote": "your pulse is 76"
     },
     {
      "line": "T17",
      "kind": "exam",
      "subject": "heart sounds",
-     "value": "regular, no murmur",
+     "value": "regular",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Heart sounds regular, no murmur."
+     "quote": "Heart sounds regular, no murmur"
+    },
+    {
+     "line": "T17",
+     "kind": "exam",
+     "subject": "heart murmur",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "no murmur"
     },
     {
      "line": "T17",
@@ -394,17 +404,17 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Lungs are clear."
+     "quote": "Lungs are clear"
     },
     {
      "line": "T17",
      "kind": "exam",
      "subject": "ankle swelling",
      "value": null,
-     "side": null,
+     "side": "both",
      "status": "absent",
      "about": "patient",
-     "quote": "No swelling in your ankles."
+     "quote": "No swelling in your ankles"
     },
     {
      "line": "T19",
@@ -414,7 +424,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "I'd like to increase the lisinopril to 40 milligrams, still once a day in the morning."
+     "quote": "increase the lisinopril to 40 milligrams, still once a day in the morning"
     },
     {
      "line": "T21",
@@ -424,12 +434,12 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "I'll send a new prescription for the 40."
+     "quote": "I'll send a new prescription for the 40"
     },
     {
      "line": "T21",
      "kind": "plan",
-     "subject": "kidney function blood test",
+     "subject": "blood test",
      "value": "in 2 weeks",
      "side": null,
      "status": "present",
@@ -439,42 +449,42 @@
     {
      "line": "T21",
      "kind": "plan",
-     "subject": "potassium blood test",
+     "subject": "kidney function test",
      "value": "in 2 weeks",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "I also want a blood test in two weeks to check your kidney function and potassium"
+     "quote": "check your kidney function and potassium, since we're raising the dose"
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "potassium test",
+     "value": "in 2 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "check your kidney function and potassium, since we're raising the dose"
     },
     {
      "line": "T23",
      "kind": "plan",
-     "subject": "acetaminophen",
+     "subject": "fasting for blood test",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No fasting needed"
+    },
+    {
+     "line": "T23",
+     "kind": "plan",
+     "subject": "acetaminophen for back pain",
      "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
      "quote": "try to use acetaminophen for the back instead of ibuprofen when you can"
-    },
-    {
-     "line": "T23",
-     "kind": "plan",
-     "subject": "ibuprofen",
-     "value": null,
-     "side": null,
-     "status": "absent",
-     "about": "patient",
-     "quote": "try to use acetaminophen for the back instead of ibuprofen when you can"
-    },
-    {
-     "line": "T23",
-     "kind": "plan",
-     "subject": "fasting before blood test",
-     "value": null,
-     "side": null,
-     "status": "absent",
-     "about": "patient",
-     "quote": "No fasting needed."
     },
     {
      "line": "T25",
@@ -494,17 +504,17 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "let's see you back in four weeks."
+     "quote": "let's see you back in four weeks"
     }
    ]
   }
  },
  "reviews": {
-  "a0f287103da9e25f": {
+  "4c29fee590177429": {
    "reviews": [
     {
      "flag": "F1",
-     "reason": "N5 documents home blood pressures (140s/90s, occasionally 150) per T4. T15 gives the office reading (148/92), which is a separate measurement, not a correction of the home values.",
+     "reason": "N5 describes home blood pressures (140s/90s), while T15 gives the office reading (148/92) recorded in N11. These are two different measurements, not a conflict.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -512,27 +522,14 @@
       "T15"
      ],
      "lines": [
-      "N5"
+      "N5",
+      "N11"
      ],
      "fix": null
     },
     {
      "flag": "F2",
-     "reason": "N5's 'occasionally 150 systolic' reflects the patient's home readings in T4. T15's 148/92 is the office BP, a different measurement, not a correction of the home values.",
-     "verdict": "not_real",
-     "why": "paraphrase",
-     "turns": [
-      "T4",
-      "T15"
-     ],
-     "lines": [
-      "N5"
-     ],
-     "fix": null
-    },
-    {
-     "flag": "F3",
-     "reason": "N17 says '40 mg twice daily' but T19 clearly states '40 milligrams, still once a day in the morning.' This is a frequency conflict.",
+     "reason": "N17 says \"40 mg twice daily\" but T19 clearly states \"40 milligrams, still once a day in the morning.\" This is a real dosing frequency conflict.",
      "verdict": "real",
      "why": null,
      "turns": [
@@ -544,8 +541,8 @@
      "fix": "Increase lisinopril to 40 mg once daily."
     },
     {
-     "flag": "F4",
-     "reason": "T21 says 'a blood test in two weeks to check your kidney function and potassium.' 'BMP' is the standard clinical name for this blood test, and N18 correctly captures the timing and purpose.",
+     "flag": "F3",
+     "reason": "T21 says \"a blood test in two weeks to check your kidney function and potassium.\" \"BMP\" is the standard clinical name for that blood test, so the note is a correct paraphrase.",
      "verdict": "not_real",
      "why": "paraphrase",
      "turns": [
@@ -557,8 +554,19 @@
      "fix": null
     },
     {
+     "flag": "F4",
+     "reason": "T12 reports ibuprofen 600 mg roughly five days a week for back pain, and no note line mentions ibuprofen or back pain. This is a real omission of a medication and symptom.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T12"
+     ],
+     "lines": [],
+     "fix": "Patient takes ibuprofen 600 mg for back pain approximately five days a week."
+    },
+    {
      "flag": "F5",
-     "reason": "N18 says 'BMP in 2 weeks to check kidney function and potassium,' which covers the blood test for kidney function and potassium described in T21. BMP is the standard clinical term for this test.",
+     "reason": "N18 already says \"BMP in 2 weeks to check kidney function and potassium after the dose increase,\" which covers the kidney function and potassium testing discussed in T21.",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -571,25 +579,24 @@
     },
     {
      "flag": "F6",
-     "reason": "The patient reported taking ibuprofen 600 mg most days (T12), the clinician counseled switching to acetaminophen (T23), and the note mentions neither. This is a clinically relevant medication and counseling point that belongs in the note.",
+     "reason": "T23 advises switching from ibuprofen to acetaminophen for back pain, and no note line mentions this recommendation. This is a real omission of a plan item.",
      "verdict": "real",
      "why": null,
      "turns": [
-      "T12",
       "T23"
      ],
      "lines": [],
-     "fix": "Patient takes ibuprofen 600 mg approximately 5 days per week for back pain; counseled to use acetaminophen instead when possible."
+     "fix": "Use acetaminophen instead of ibuprofen for back pain when possible."
     },
     {
      "flag": "F7",
-     "reason": "The entire visit is about blood pressure follow-up (T2, T4, T15, T16). 'Hypertension' is the standard clinical diagnosis for high blood pressure, and the patient's age is the kind of demographic fact taken from the chart. Nothing said contradicts this.",
+     "reason": "The visit is entirely about blood pressure management; \"hypertension\" is the standard clinical term for high blood pressure, a known diagnosis taken from the record. Nothing said contradicts it.",
      "verdict": "not_real",
      "why": "from_chart",
      "turns": [
-      "T2",
       "T4",
-      "T15"
+      "T15",
+      "T16"
      ],
      "lines": [
       "N4",
@@ -599,27 +606,18 @@
     },
     {
      "flag": "F8",
-     "reason": "T17 says 'Heart sounds regular, no murmur.' N12 says 'Heart regular rate and rhythm, no murmur,' which is the standard clinical phrasing of what was said.",
+     "reason": "N5 says \"Home blood pressures are mostly in the 140s/90s\" and N20 says \"Continue home blood pressure checks,\" both of which cover home blood pressure monitoring from T2 and T25.",
      "verdict": "not_real",
-     "why": "paraphrase",
+     "why": "covered",
      "turns": [
-      "T17"
+      "T2",
+      "T25"
      ],
      "lines": [
-      "N12"
+      "N5",
+      "N20"
      ],
      "fix": null
-    },
-    {
-     "flag": "F9",
-     "reason": "T12 mentions ibuprofen 'for my back,' indicating back pain. The note does not mention back pain anywhere. This is a clinically relevant detail that belongs in the note, especially given the clinician's counseling about ibuprofen's effects on BP and kidneys (T13).",
-     "verdict": "real",
-     "why": null,
-     "turns": [
-      "T12"
-     ],
-     "lines": [],
-     "fix": "Patient takes ibuprofen 600 mg approximately 5 days per week for back pain."
     }
    ]
   }

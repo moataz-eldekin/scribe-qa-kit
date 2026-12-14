@@ -130,10 +130,11 @@ const at = (f: Fact) => `(${f.line})`;
 /** Is a note fact a generic "no known allergies" line? */
 const noAllergies = (f: Fact) => f.kind === "allergy" && negative(f.status) && f.key === "drug allergies";
 
-export function buildFlags(visit: Pick<Visit, "patient">, facts: Fact[], lines: NoteLine[]): { flags: Flag[]; matches: Record<string, string[]> } {
+export function buildFlags(visit: Pick<Visit, "patient">, facts: Fact[], lines: NoteLine[], turns: Turn[] = []): { flags: Flag[]; matches: Record<string, string[]> } {
   const note = facts.filter((f) => f.side === "note");
   const talk = facts.filter((f) => f.side === "transcript");
   const lineText = new Map(lines.map((l) => [l.id, l.text]));
+  const turnText = new Map(turns.map((t) => [t.id, t.text]));
   const flags: Omit<Flag, "id">[] = [];
   const matches: Record<string, string[]> = {};
   const usedTalk = new Set<string>();
@@ -186,8 +187,14 @@ export function buildFlags(visit: Pick<Visit, "patient">, facts: Fact[], lines: 
       continue;
     }
     cands.forEach((t) => usedTalk.add(t.id));
-    const conflict = compare(nf, cands, note, talk);
+    const conflict = compare(nf, cands, note, talk, turnText);
     if (conflict) {
+      // Two facts on one line with the same problem (two numbers in "140s/90s, occasionally 150") are one flag.
+      const twin = flags.find((f) => f.kind === "conflict" && f.field === conflict.field && f.lines.join() === nf.line && f.turns.join() === [...new Set(conflict.tf.map((t) => t.line))].join());
+      if (twin) {
+        twin.noteFacts.push(nf.id);
+        continue;
+      }
       flags.push({ kind: "conflict", field: conflict.field, severity: conflictSeverity(nf, conflict.field), factKind: nf.kind, subject: nf.subject, text: conflict.text, noteFacts: [nf.id], transcriptFacts: conflict.tf.map((t) => t.id), lines: [nf.line], turns: [...new Set(conflict.tf.map((t) => t.line))], state: "open" });
     } else {
       matches[nf.id] = cands.map((t) => t.id);
@@ -263,7 +270,7 @@ export function buildFlags(visit: Pick<Visit, "patient">, facts: Fact[], lines: 
 
 export const rank = (s: Severity) => (s === "high" ? 0 : s === "medium" ? 1 : 2);
 
-function compare(nf: Fact, cands: Fact[], note: Fact[], talk: Fact[]): { field: ConflictField; text: string; tf: Fact[] } | undefined {
+function compare(nf: Fact, cands: Fact[], note: Fact[], talk: Fact[], turnText: Map<string, string>): { field: ConflictField; text: string; tf: Fact[] } | undefined {
   // Facts with the very same subject come first ("home blood pressure" is not compared with the office reading).
   const exact = cands.filter((t) => t.key === nf.key);
   const base = exact.length ? exact : cands;
@@ -309,11 +316,13 @@ function compare(nf: Fact, cands: Fact[], note: Fact[], talk: Fact[]): { field: 
       const latest = numbered[numbered.length - 1];
       if (!numbersWithin(nf.numbers, latest.numbers)) {
         const earlier = numbered.slice(0, -1).find((t) => numbersWithin(nf.numbers, t.numbers));
-        if (earlier && turnN(earlier) < turnN(latest) && !numbered.slice(0, -1).some((t) => numbersWithin(nf.numbers, t.numbers) && numbersWithin(latest.numbers, t.numbers))) {
+        // A vital sign or result is measured, not corrected: a home reading and the office reading are both right.
+        if (nf.kind !== "vital" && nf.kind !== "result" && earlier && turnN(earlier) < turnN(latest) && !numbered.slice(0, -1).some((t) => numbersWithin(nf.numbers, t.numbers) && numbersWithin(latest.numbers, t.numbers))) {
           return { field: "corrected", tf: [earlier, latest], text: `The note says ${nf.subject} ${nf.value ?? ""} ${at(nf)}. That was said first ${at(earlier)}, but later in the visit ${who(latest)} corrected it: ${said(latest)} ${at(latest)}.`.replace(/\s+/g, " ") };
         }
         // The note's numbers may come from several things said about it ("7.4, down from 8.1" read as two facts).
-        const heardNums = [...new Set(numbered.flatMap((t) => [...t.numbers, ...numbersIn(t.quote)]))];
+        // ...and against the whole turns they were said in ("or the fever goes over 104" in the same sentence).
+        const heardNums = [...new Set(numbered.flatMap((t) => [...t.numbers, ...numbersIn(t.quote), ...numbersIn(turnText.get(t.line) ?? null)]))];
         if (!numbered.some((t) => numbersWithin(nf.numbers, t.numbers)) && !numbersWithin(nf.numbers, heardNums)) {
           return { field: "value", tf: [latest], text: `The note says ${nf.subject} ${nf.value ?? ""} ${at(nf)}, but in the visit ${who(latest)} said ${said(latest)} ${at(latest)}.`.replace(/\s+/g, " ") };
         }

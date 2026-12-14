@@ -14,29 +14,19 @@
     },
     {
      "line": "N2",
-     "kind": "identity",
-     "subject": "sex",
-     "value": "woman",
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "Linda Okafor is a 58-year-old woman"
-    },
-    {
-     "line": "N2",
      "kind": "symptom",
      "subject": "right knee pain",
      "value": "3 weeks",
      "side": "right",
      "status": "present",
      "about": "patient",
-     "quote": "3 weeks of right knee pain that began after a weekend of kneeling"
+     "quote": "3 weeks of right knee pain that began after a weekend of kneeling while gardening"
     },
     {
      "line": "N3",
      "kind": "symptom",
      "subject": "medial knee pain",
-     "value": "worse on stairs",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -46,7 +36,7 @@
      "line": "N4",
      "kind": "symptom",
      "subject": "knee swelling",
-     "value": "by evening",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -85,12 +75,22 @@
     {
      "line": "N6",
      "kind": "symptom",
-     "subject": "knee redness",
+     "subject": "redness",
      "value": null,
      "side": null,
      "status": "absent",
      "about": "patient",
      "quote": "Denies fever or redness"
+    },
+    {
+     "line": "N7",
+     "kind": "plan",
+     "subject": "ice",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Ice and acetaminophen help a little"
     },
     {
      "line": "N7",
@@ -110,7 +110,7 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "Left knee with mild effusion, no erythema or warmth"
+     "quote": "Left knee with mild effusion"
     },
     {
      "line": "N9",
@@ -120,7 +120,7 @@
      "side": "left",
      "status": "absent",
      "about": "patient",
-     "quote": "Left knee with mild effusion, no erythema or warmth"
+     "quote": "no erythema or warmth"
     },
     {
      "line": "N9",
@@ -130,7 +130,7 @@
      "side": "left",
      "status": "absent",
      "about": "patient",
-     "quote": "Left knee with mild effusion, no erythema or warmth"
+     "quote": "no erythema or warmth"
     },
     {
      "line": "N10",
@@ -175,18 +175,28 @@
     {
      "line": "N14",
      "kind": "exam",
-     "subject": "range of motion",
-     "value": "full, pain at end flexion",
+     "subject": "knee range of motion",
+     "value": "full",
      "side": null,
      "status": "present",
      "about": "patient",
      "quote": "Full range of motion with pain at end flexion"
     },
     {
+     "line": "N14",
+     "kind": "symptom",
+     "subject": "pain at end flexion",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "pain at end flexion"
+    },
+    {
      "line": "N16",
      "kind": "problem",
      "subject": "medial knee pain",
-     "value": "after kneeling",
+     "value": null,
      "side": null,
      "status": "present",
      "about": "patient",
@@ -205,7 +215,7 @@
     {
      "line": "N18",
      "kind": "plan",
-     "subject": "x-ray left knee",
+     "subject": "x-ray of left knee",
      "value": null,
      "side": "left",
      "status": "present",
@@ -236,7 +246,7 @@
      "line": "N21",
      "kind": "plan",
      "subject": "quadriceps strengthening exercises",
-     "value": "home, handout given",
+     "value": "home",
      "side": null,
      "status": "present",
      "about": "patient",
@@ -246,9 +256,9 @@
      "line": "N22",
      "kind": "plan",
      "subject": "physical therapy",
-     "value": "in 4 weeks if not improved",
+     "value": "in 4 weeks",
      "side": null,
-     "status": "present",
+     "status": "uncertain",
      "about": "patient",
      "quote": "If not improved in 4 weeks, discuss physical therapy"
     }
@@ -260,21 +270,11 @@
      "line": "T2",
      "kind": "symptom",
      "subject": "knee pain",
-     "value": "3 weeks",
+     "value": "about 3 weeks",
      "side": "left",
      "status": "present",
      "about": "patient",
      "quote": "My left knee. It's been hurting for about three weeks"
-    },
-    {
-     "line": "T2",
-     "kind": "history",
-     "subject": "kneeling in garden",
-     "value": null,
-     "side": null,
-     "status": "present",
-     "about": "patient",
-     "quote": "ever since I spent a weekend kneeling in the garden"
     },
     {
      "line": "T4",
@@ -284,7 +284,7 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "Mostly on the inside of the left knee. It's worse going down stairs"
+     "quote": "Mostly on the inside of the left knee. It's worse going down stairs."
     },
     {
      "line": "T6",
@@ -294,27 +294,27 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "It swells a little by the evening"
+     "quote": "It swells a little by the evening."
     },
     {
      "line": "T6",
      "kind": "symptom",
      "subject": "knee locking",
      "value": null,
-     "side": "left",
+     "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "It hasn't locked or given way"
+     "quote": "It hasn't locked or given way."
     },
     {
      "line": "T6",
      "kind": "symptom",
      "subject": "knee giving way",
      "value": null,
-     "side": "left",
+     "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "It hasn't locked or given way"
+     "quote": "It hasn't locked or given way."
     },
     {
      "line": "T8",
@@ -324,7 +324,7 @@
      "side": null,
      "status": "absent",
      "about": "patient",
-     "quote": "No fever"
+     "quote": "No fever."
     },
     {
      "line": "T8",
@@ -334,7 +334,7 @@
      "side": "left",
      "status": "absent",
      "about": "patient",
-     "quote": "I haven't noticed any redness"
+     "quote": "I haven't noticed any redness."
     },
     {
      "line": "T10",
@@ -344,17 +344,7 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "Ice, and Tylenol a couple of times. It helps a bit"
-    },
-    {
-     "line": "T10",
-     "kind": "plan",
-     "subject": "ice",
-     "value": null,
-     "side": "left",
-     "status": "present",
-     "about": "patient",
-     "quote": "Ice, and Tylenol a couple of times. It helps a bit"
+     "quote": "Ice, and Tylenol a couple of times."
     },
     {
      "line": "T12",
@@ -364,7 +354,7 @@
      "side": "right",
      "status": "absent",
      "about": "patient",
-     "quote": "No, the right one is fine"
+     "quote": "No, the right one is fine."
     },
     {
      "line": "T13",
@@ -404,7 +394,7 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "You're tender along the inner joint line"
+     "quote": "You're tender along the inner joint line."
     },
     {
      "line": "T13",
@@ -414,7 +404,7 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "Your ligaments feel stable"
+     "quote": "Your ligaments feel stable."
     },
     {
      "line": "T13",
@@ -424,7 +414,7 @@
      "side": "left",
      "status": "absent",
      "about": "patient",
-     "quote": "The McMurray test is negative"
+     "quote": "The McMurray test is negative."
     },
     {
      "line": "T13",
@@ -434,7 +424,7 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "You have full range of motion, with some pain at the end of bending"
+     "quote": "You have full range of motion, with some pain at the end of bending."
     },
     {
      "line": "T13",
@@ -444,17 +434,17 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "some pain at the end of bending"
+     "quote": "with some pain at the end of bending."
     },
     {
      "line": "T15",
      "kind": "problem",
      "subject": "meniscus tear",
      "value": null,
-     "side": null,
+     "side": "left",
      "status": "absent",
      "about": "patient",
-     "quote": "Nothing on the exam suggests a tear"
+     "quote": "Nothing on the exam suggests a tear."
     },
     {
      "line": "T15",
@@ -464,7 +454,7 @@
      "side": "left",
      "status": "uncertain",
      "about": "patient",
-     "quote": "I think this is most likely irritation from the kneeling"
+     "quote": "most likely irritation from the kneeling"
     },
     {
      "line": "T15",
@@ -484,17 +474,17 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "I'd like an X-ray of the left knee to look at the joint"
+     "quote": "I'd like an X-ray of the left knee to look at the joint."
     },
     {
      "line": "T17",
-     "kind": "medication",
+     "kind": "plan",
      "subject": "ibuprofen",
-     "value": "400 mg three times a day with food for up to 10 days",
+     "value": "400 mg three times a day with food, for up to 10 days",
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "take ibuprofen 400 milligrams three times a day with food, for up to ten days"
+     "quote": "take ibuprofen 400 milligrams three times a day with food, for up to ten days."
     },
     {
      "line": "T17",
@@ -504,7 +494,7 @@
      "side": "left",
      "status": "present",
      "about": "patient",
-     "quote": "Keep icing it after activity"
+     "quote": "Keep icing it after activity."
     },
     {
      "line": "T19",
@@ -514,27 +504,27 @@
      "side": null,
      "status": "present",
      "about": "patient",
-     "quote": "I'll give you a sheet of quad strengthening exercises"
+     "quote": "I'll give you a sheet of quad strengthening exercises."
     },
     {
      "line": "T19",
      "kind": "plan",
      "subject": "physical therapy",
-     "value": "in 4 weeks if not better",
+     "value": "in 4 weeks",
      "side": null,
      "status": "uncertain",
      "about": "patient",
-     "quote": "If it's not better in four weeks, we'll talk about physical therapy"
+     "quote": "If it's not better in four weeks, we'll talk about physical therapy."
     }
    ]
   }
  },
  "reviews": {
-  "c00b21ce6fb1b111": {
+  "0b2982c5c192e385": {
    "reviews": [
     {
      "flag": "F1",
-     "reason": "The note says right knee (N2) but the patient (T2, T4) and clinician (T13, T15) consistently said left knee.",
+     "reason": "The note says 'right knee pain' (N2), but the patient (T2, T4) and clinician (T13, T15) consistently say 'left knee.'",
      "verdict": "real",
      "why": null,
      "turns": [
@@ -550,7 +540,7 @@
     },
     {
      "flag": "F2",
-     "reason": "The note records a positive Lachman test (N13), but no Lachman test was mentioned anywhere in the visit conversation. The clinician's exam summary (T13) does not include it.",
+     "reason": "The note records a 'Positive Lachman test' (N13), but no Lachman test is mentioned anywhere in the visit conversation. The clinician's exam summary (T13) does not include it.",
      "verdict": "real",
      "why": null,
      "turns": [
@@ -563,7 +553,20 @@
     },
     {
      "flag": "F3",
-     "reason": "The clinician said 'some pain at the end of bending' (T13), and N14 says 'pain at end flexion,' which is the same thing in clinical terms.",
+     "reason": "The note says 'pain at end flexion' (N14), and the clinician said 'some pain at the end of bending' (T13). 'End flexion' is the standard clinical term for 'end of bending,' so the note is a paraphrase of what was said.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T13"
+     ],
+     "lines": [
+      "N14"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F4",
+     "reason": "The note line N14 says 'Full range of motion with pain at end flexion,' which covers the clinician's statement 'full range of motion, with some pain at the end of bending' (T13). 'End flexion' is the clinical equivalent of 'end of bending.'",
      "verdict": "not_real",
      "why": "covered",
      "turns": [
@@ -575,21 +578,8 @@
      "fix": null
     },
     {
-     "flag": "F4",
-     "reason": "N2 says 'after a weekend of kneeling while gardening,' which covers the patient's statement about spending a weekend kneeling in the garden (T2).",
-     "verdict": "not_real",
-     "why": "covered",
-     "turns": [
-      "T2"
-     ],
-     "lines": [
-      "N2"
-     ],
-     "fix": null
-    },
-    {
      "flag": "F5",
-     "reason": "The patient asked 'Is it torn?' and the clinician said 'Nothing on the exam suggests a tear' (T15). The note does not record this discussion, and it is clinically relevant to the assessment.",
+     "reason": "The clinician said 'Nothing on the exam suggests a tear' (T15) in response to the patient asking 'Is it torn?' (T14). This is a clinical assessment that belongs in the note, but the note does not mention it.",
      "verdict": "real",
      "why": null,
      "turns": [
