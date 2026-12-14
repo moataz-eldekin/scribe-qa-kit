@@ -2,7 +2,7 @@
 
 An open-source app that checks a visit note against the visit it came from. Give it the transcript of the visit and the note a scribe (a person or an AI scribe) wrote from it. It matches every fact in the note to what was said and flags three kinds of error: what the note says that nobody said, what the note gets wrong (a dose, how often, a side, has or denies, the patient's or a family member's, a dose corrected later in the visit, the patient's age), and what was said that the note leaves out. Built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads every clinical fact on both sides with the exact words. Plain code matches the facts and raises every flag. [Sully M1](https://docs.sully.ai/sully-m1.md) rechecks each flag against the whole visit and writes the fix, and plain code checks every answer. The provider confirms or dismisses each flag, signs the check, and prints the report. The home page scores every scribe across checks.
 
-**Try it:** the live demo and the video walkthrough are coming. Until then, run it locally: without keys it replays a recorded live run of the 8 sample visits.
+**Try it:** [live demo](https://sullybuild.vercel.app/scribe-qa) (capped at about 60 live Sully requests a day; after that the sample visits replay a recorded run), [video walkthrough](https://youtu.be/H8Zl3vH5g0E).
 
 <p>
   <img src="docs/screenshots/visit.png" alt="One check: the flags on the left, the note and the visit on the right, with the flagged line and the turn it contradicts highlighted" width="820">
