@@ -1,0 +1,7 @@
+{
+  "errors": [
+    { "id": "side", "kinds": ["conflict"], "fields": ["side"], "match": ["knee"], "line": "right knee pain", "about": "Left knee said throughout; the HPI says right." },
+    { "id": "lachman", "kinds": ["invented"], "match": ["lachman"], "about": "No Lachman test was done or said; the note says positive." }
+  ],
+  "must_not_flag": ["x-ray", "ibuprofen", "mcmurray"]
+}

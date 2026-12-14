@@ -1,0 +1,522 @@
+{
+ "chunks": {
+  "08abee7b7cc5a6e8": {
+   "facts": [
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "name",
+     "value": "James Holloway",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "James Holloway is a 45-year-old man"
+    },
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "age",
+     "value": "45",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "45-year-old man"
+    },
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "sex",
+     "value": "male",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "45-year-old man"
+    },
+    {
+     "line": "N2",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": "3 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "3-week cough that started after a cold"
+    },
+    {
+     "line": "N2",
+     "kind": "history",
+     "subject": "cold",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "started after a cold"
+    },
+    {
+     "line": "N3",
+     "kind": "symptom",
+     "subject": "sputum",
+     "value": "clear, morning",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Productive of clear morning sputum"
+    },
+    {
+     "line": "N4",
+     "kind": "symptom",
+     "subject": "hemoptysis",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No hemoptysis"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "fever",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies fever"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "night sweats",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies fever, night sweats and weight loss"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "weight loss",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies fever, night sweats and weight loss"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "nocturnal wheeze",
+     "value": "occasional",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Occasional nocturnal wheeze"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "heartburn",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies heartburn"
+    },
+    {
+     "line": "N8",
+     "kind": "social",
+     "subject": "smoking",
+     "value": "1 pack per day for 20 years",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Smokes 1 pack per day for 20 years"
+    },
+    {
+     "line": "N10",
+     "kind": "vital",
+     "subject": "spo2",
+     "value": "98%",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "SpO2 98%"
+    },
+    {
+     "line": "N10",
+     "kind": "vital",
+     "subject": "temperature",
+     "value": "98.4 F",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "temp 98.4 F"
+    },
+    {
+     "line": "N11",
+     "kind": "exam",
+     "subject": "expiratory wheezes",
+     "value": "scattered",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Scattered expiratory wheezes"
+    },
+    {
+     "line": "N11",
+     "kind": "exam",
+     "subject": "crackles",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "no crackles"
+    },
+    {
+     "line": "N12",
+     "kind": "exam",
+     "subject": "oropharynx",
+     "value": "normal",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Oropharynx normal"
+    },
+    {
+     "line": "N14",
+     "kind": "problem",
+     "subject": "post-viral cough with airway hyperreactivity",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Post-viral cough with airway hyperreactivity"
+    },
+    {
+     "line": "N16",
+     "kind": "plan",
+     "subject": "chest x-ray",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Chest X-ray"
+    },
+    {
+     "line": "N17",
+     "kind": "plan",
+     "subject": "benzonatate",
+     "value": "100 mg TID PRN cough",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Benzonatate 100 mg TID PRN cough"
+    },
+    {
+     "line": "N18",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "if cough lasts 3 more weeks, or for hemoptysis or shortness of breath",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Return if the cough lasts 3 more weeks, or for hemoptysis or shortness of breath"
+    }
+   ]
+  },
+  "b1450749d96f1b0d": {
+   "facts": [
+    {
+     "line": "T2",
+     "kind": "identity",
+     "subject": "age",
+     "value": "54",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "March 3rd, 1972. I'm 54."
+    },
+    {
+     "line": "T4",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": "3 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "A cough that won't go away. About three weeks now."
+    },
+    {
+     "line": "T4",
+     "kind": "history",
+     "subject": "cold",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "It started with a cold."
+    },
+    {
+     "line": "T6",
+     "kind": "symptom",
+     "subject": "sputum",
+     "value": "clear mucus in the morning",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Some clear mucus in the morning."
+    },
+    {
+     "line": "T6",
+     "kind": "symptom",
+     "subject": "hemoptysis",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No blood."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "fever",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No fever."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "night sweats",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No sweats."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "weight loss",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "My weight's the same."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "wheezing",
+     "value": "at night sometimes",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "A little wheezy at night sometimes."
+    },
+    {
+     "line": "T12",
+     "kind": "symptom",
+     "subject": "heartburn",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No."
+    },
+    {
+     "line": "T12",
+     "kind": "symptom",
+     "subject": "acid reflux",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No."
+    },
+    {
+     "line": "T13",
+     "kind": "vital",
+     "subject": "oxygen saturation",
+     "value": "98 percent",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your oxygen is 98 percent"
+    },
+    {
+     "line": "T13",
+     "kind": "vital",
+     "subject": "temperature",
+     "value": "98.4",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "your temperature is 98.4"
+    },
+    {
+     "line": "T13",
+     "kind": "exam",
+     "subject": "lung exam",
+     "value": "scattered wheezes",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Some scattered wheezes"
+    },
+    {
+     "line": "T13",
+     "kind": "exam",
+     "subject": "lung exam",
+     "value": "no crackles",
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "no crackles"
+    },
+    {
+     "line": "T13",
+     "kind": "exam",
+     "subject": "throat exam",
+     "value": "normal",
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Throat looks normal."
+    },
+    {
+     "line": "T15",
+     "kind": "problem",
+     "subject": "pneumonia",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "I don't hear signs of pneumonia"
+    },
+    {
+     "line": "T15",
+     "kind": "plan",
+     "subject": "chest x-ray",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'd like a chest X-ray."
+    },
+    {
+     "line": "T17",
+     "kind": "problem",
+     "subject": "post-viral cough",
+     "value": null,
+     "side": null,
+     "status": "uncertain",
+     "about": "patient",
+     "quote": "This is probably a cough that lingers after a viral infection, with some airway irritation."
+    },
+    {
+     "line": "T17",
+     "kind": "plan",
+     "subject": "benzonatate",
+     "value": "100 mg three times a day as needed",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'll prescribe benzonatate, 100 milligrams three times a day as needed for cough."
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "in 3 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "If it's still going in three weeks, or you cough up blood or get short of breath, come back sooner."
+    }
+   ]
+  }
+ },
+ "reviews": {
+  "a77f8d35cb40820a": {
+   "reviews": [
+    {
+     "flag": "F1",
+     "reason": "The patient states he is 54 in T2, but the note says 45 in N2.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T2"
+     ],
+     "lines": [
+      "N2"
+     ],
+     "fix": "James Holloway is a 54-year-old man with a 3-week cough that started after a cold."
+    },
+    {
+     "flag": "F2",
+     "reason": "T13 says 'Throat looks normal,' which is the same as N12 'Oropharynx normal' \u2014 a standard clinical paraphrase.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T13"
+     ],
+     "lines": [
+      "N12"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F3",
+     "reason": "Nothing in the visit conversation mentions smoking, yet N8 states a specific smoking history.",
+     "verdict": "real",
+     "why": null,
+     "turns": [],
+     "lines": [
+      "N8"
+     ],
+     "fix": "Remove this line."
+    },
+    {
+     "flag": "F4",
+     "reason": "T13 explicitly says 'no crackles,' so N11's mention of no crackles is supported by the visit.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T13"
+     ],
+     "lines": [
+      "N11"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F5",
+     "reason": "N11 records 'Scattered expiratory wheezes, no crackles,' which covers the lung exam findings from T13.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T13"
+     ],
+     "lines": [
+      "N11"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F6",
+     "reason": "T15 includes 'I don't hear signs of pneumonia,' which is a reassuring clinical statement made during the visit and not captured in the note.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T15"
+     ],
+     "lines": [],
+     "fix": "No signs of pneumonia on exam."
+    }
+   ]
+  }
+ }
+}

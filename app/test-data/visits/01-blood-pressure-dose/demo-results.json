@@ -1,0 +1,627 @@
+{
+ "chunks": {
+  "621476e8e2ec0cce": {
+   "facts": [
+    {
+     "line": "N2",
+     "kind": "problem",
+     "subject": "blood pressure follow-up",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Blood pressure follow-up."
+    },
+    {
+     "line": "N4",
+     "kind": "identity",
+     "subject": "name",
+     "value": "Robert Chen",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Robert Chen is a 61-year-old man"
+    },
+    {
+     "line": "N4",
+     "kind": "identity",
+     "subject": "age",
+     "value": "61",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Robert Chen is a 61-year-old man"
+    },
+    {
+     "line": "N4",
+     "kind": "identity",
+     "subject": "sex",
+     "value": "male",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Robert Chen is a 61-year-old man"
+    },
+    {
+     "line": "N4",
+     "kind": "problem",
+     "subject": "hypertension",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "seen for follow-up of hypertension"
+    },
+    {
+     "line": "N5",
+     "kind": "vital",
+     "subject": "home blood pressure",
+     "value": "140s/90s",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Home blood pressures are mostly in the 140s/90s"
+    },
+    {
+     "line": "N5",
+     "kind": "vital",
+     "subject": "home blood pressure",
+     "value": "150 systolic",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "occasionally 150 systolic"
+    },
+    {
+     "line": "N6",
+     "kind": "medication",
+     "subject": "lisinopril",
+     "value": "20 mg once daily",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "He takes lisinopril 20 mg once daily with no missed doses."
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "dizziness",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "headache",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "chest pain",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "He denies cough, dizziness, headache, chest pain and shortness"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "shortness of breath",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "He denies cough, dizziness, headache, chest pain and shortness of breath."
+    },
+    {
+     "line": "N9",
+     "kind": "medication",
+     "subject": "lisinopril",
+     "value": "20 mg once daily",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Lisinopril 20 mg once daily"
+    },
+    {
+     "line": "N11",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "148/92",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BP 148/92, pulse 76."
+    },
+    {
+     "line": "N11",
+     "kind": "vital",
+     "subject": "pulse",
+     "value": "76",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BP 148/92, pulse 76."
+    },
+    {
+     "line": "N12",
+     "kind": "exam",
+     "subject": "heart",
+     "value": "regular rate and rhythm",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Heart regular rate and rhythm, no murmur."
+    },
+    {
+     "line": "N12",
+     "kind": "exam",
+     "subject": "heart murmur",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Heart regular rate and rhythm, no murmur."
+    },
+    {
+     "line": "N13",
+     "kind": "exam",
+     "subject": "lungs",
+     "value": "clear to auscultation",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Lungs clear to auscultation."
+    },
+    {
+     "line": "N14",
+     "kind": "exam",
+     "subject": "ankle edema",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No ankle edema."
+    },
+    {
+     "line": "N16",
+     "kind": "problem",
+     "subject": "hypertension",
+     "value": "not at goal",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Hypertension, not at goal."
+    },
+    {
+     "line": "N17",
+     "kind": "plan",
+     "subject": "lisinopril",
+     "value": "40 mg twice daily",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Increase lisinopril to 40 mg twice daily."
+    },
+    {
+     "line": "N18",
+     "kind": "plan",
+     "subject": "bmp",
+     "value": "in 2 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BMP in 2 weeks to check kidney function and potassium"
+    },
+    {
+     "line": "N19",
+     "kind": "plan",
+     "subject": "fasting",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No fasting needed."
+    },
+    {
+     "line": "N20",
+     "kind": "plan",
+     "subject": "home blood pressure checks",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Continue home blood pressure checks."
+    },
+    {
+     "line": "N21",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "in 4 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Follow-up visit in 4 weeks."
+    }
+   ]
+  },
+  "9a7b8584bfeaae31": {
+   "facts": [
+    {
+     "line": "T4",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "140s-150/90",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Mostly in the 140s on top, sometimes 150. The bottom number is usually around 90."
+    },
+    {
+     "line": "T6",
+     "kind": "medication",
+     "subject": "lisinopril",
+     "value": "20 mg once daily in the morning",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Yes, the 20 milligram, once a day in the morning. I haven't missed any."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No cough."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "dizziness",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No dizziness."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "headaches",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, none of that."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "chest pain",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, none of that."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "shortness of breath",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, none of that."
+    },
+    {
+     "line": "T12",
+     "kind": "medication",
+     "subject": "ibuprofen",
+     "value": "600 mg most days, maybe five days a week",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Just ibuprofen for my back. Usually 600 milligrams, most days, maybe five days a week."
+    },
+    {
+     "line": "T12",
+     "kind": "symptom",
+     "subject": "back pain",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Just ibuprofen for my back."
+    },
+    {
+     "line": "T15",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "148/92",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your blood pressure today is 148 over 92"
+    },
+    {
+     "line": "T15",
+     "kind": "vital",
+     "subject": "pulse",
+     "value": "76",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "your pulse is 76."
+    },
+    {
+     "line": "T17",
+     "kind": "exam",
+     "subject": "heart sounds",
+     "value": "regular, no murmur",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Heart sounds regular, no murmur."
+    },
+    {
+     "line": "T17",
+     "kind": "exam",
+     "subject": "lungs",
+     "value": "clear",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Lungs are clear."
+    },
+    {
+     "line": "T17",
+     "kind": "exam",
+     "subject": "ankle swelling",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No swelling in your ankles."
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "lisinopril",
+     "value": "40 mg once daily in the morning",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'd like to increase the lisinopril to 40 milligrams, still once a day in the morning."
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "lisinopril prescription",
+     "value": "40 mg",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'll send a new prescription for the 40."
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "kidney function blood test",
+     "value": "in 2 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I also want a blood test in two weeks to check your kidney function and potassium"
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "potassium blood test",
+     "value": "in 2 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I also want a blood test in two weeks to check your kidney function and potassium"
+    },
+    {
+     "line": "T23",
+     "kind": "plan",
+     "subject": "acetaminophen",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "try to use acetaminophen for the back instead of ibuprofen when you can"
+    },
+    {
+     "line": "T23",
+     "kind": "plan",
+     "subject": "ibuprofen",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "try to use acetaminophen for the back instead of ibuprofen when you can"
+    },
+    {
+     "line": "T23",
+     "kind": "plan",
+     "subject": "fasting before blood test",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No fasting needed."
+    },
+    {
+     "line": "T25",
+     "kind": "plan",
+     "subject": "home blood pressure monitoring",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Keep checking your blood pressure at home"
+    },
+    {
+     "line": "T25",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "in 4 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "let's see you back in four weeks."
+    }
+   ]
+  }
+ },
+ "reviews": {
+  "a0f287103da9e25f": {
+   "reviews": [
+    {
+     "flag": "F1",
+     "reason": "N5 documents home blood pressures (140s/90s, occasionally 150) per T4. T15 gives the office reading (148/92), which is a separate measurement, not a correction of the home values.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T4",
+      "T15"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F2",
+     "reason": "N5's 'occasionally 150 systolic' reflects the patient's home readings in T4. T15's 148/92 is the office BP, a different measurement, not a correction of the home values.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T4",
+      "T15"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F3",
+     "reason": "N17 says '40 mg twice daily' but T19 clearly states '40 milligrams, still once a day in the morning.' This is a frequency conflict.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T19"
+     ],
+     "lines": [
+      "N17"
+     ],
+     "fix": "Increase lisinopril to 40 mg once daily."
+    },
+    {
+     "flag": "F4",
+     "reason": "T21 says 'a blood test in two weeks to check your kidney function and potassium.' 'BMP' is the standard clinical name for this blood test, and N18 correctly captures the timing and purpose.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T21"
+     ],
+     "lines": [
+      "N18"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F5",
+     "reason": "N18 says 'BMP in 2 weeks to check kidney function and potassium,' which covers the blood test for kidney function and potassium described in T21. BMP is the standard clinical term for this test.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T21"
+     ],
+     "lines": [
+      "N18"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F6",
+     "reason": "The patient reported taking ibuprofen 600 mg most days (T12), the clinician counseled switching to acetaminophen (T23), and the note mentions neither. This is a clinically relevant medication and counseling point that belongs in the note.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T12",
+      "T23"
+     ],
+     "lines": [],
+     "fix": "Patient takes ibuprofen 600 mg approximately 5 days per week for back pain; counseled to use acetaminophen instead when possible."
+    },
+    {
+     "flag": "F7",
+     "reason": "The entire visit is about blood pressure follow-up (T2, T4, T15, T16). 'Hypertension' is the standard clinical diagnosis for high blood pressure, and the patient's age is the kind of demographic fact taken from the chart. Nothing said contradicts this.",
+     "verdict": "not_real",
+     "why": "from_chart",
+     "turns": [
+      "T2",
+      "T4",
+      "T15"
+     ],
+     "lines": [
+      "N4",
+      "N16"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F8",
+     "reason": "T17 says 'Heart sounds regular, no murmur.' N12 says 'Heart regular rate and rhythm, no murmur,' which is the standard clinical phrasing of what was said.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T17"
+     ],
+     "lines": [
+      "N12"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F9",
+     "reason": "T12 mentions ibuprofen 'for my back,' indicating back pain. The note does not mention back pain anywhere. This is a clinically relevant detail that belongs in the note, especially given the clinician's counseling about ibuprofen's effects on BP and kidneys (T13).",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T12"
+     ],
+     "lines": [],
+     "fix": "Patient takes ibuprofen 600 mg approximately 5 days per week for back pain."
+    }
+   ]
+  }
+ }
+}

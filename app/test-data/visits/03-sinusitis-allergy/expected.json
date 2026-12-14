@@ -1,0 +1,7 @@
+{
+  "errors": [
+    { "id": "allergy", "kinds": ["conflict", "missed"], "match": ["allerg", "penicillin", "nkda"], "about": "Penicillin allergy (hives) said; the note says NKDA." },
+    { "id": "duration", "kinds": ["conflict"], "fields": ["value"], "match": ["congestion", "sinus", "symptom", "discharge", "pressure", "3 days"], "line": "for 3 days", "about": "Ten days said; the note says 3 days." }
+  ],
+  "must_not_flag": ["doxycycline", "saline"]
+}

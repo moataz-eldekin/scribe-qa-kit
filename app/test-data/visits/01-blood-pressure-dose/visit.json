@@ -1,0 +1,15 @@
+{
+  "title": "Blood pressure follow-up",
+  "description": "Lisinopril goes up to 40 mg once a day; the note writes twice a day. The patient takes ibuprofen most days for back pain and is told to use acetaminophen instead; the note leaves all of it out. The kidney blood test is written as a BMP and must not be flagged.",
+  "patient": {
+    "name": "Robert Chen",
+    "age": 61,
+    "sex": "male"
+  },
+  "visit": {
+    "date": "2026-12-01",
+    "setting": "Blood pressure follow-up"
+  },
+  "scribe": "Scribe A",
+  "tests": "Wrong frequency, missed medicine"
+}

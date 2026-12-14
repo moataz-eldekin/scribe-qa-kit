@@ -1,0 +1,664 @@
+{
+ "chunks": {
+  "c2deb43aca3372a5": {
+   "facts": [
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "name",
+     "value": "Dorothy Price",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Dorothy Price is a 67-year-old woman"
+    },
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "age",
+     "value": "67",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Dorothy Price is a 67-year-old woman"
+    },
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "sex",
+     "value": "female",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Dorothy Price is a 67-year-old woman"
+    },
+    {
+     "line": "N2",
+     "kind": "symptom",
+     "subject": "dyspnea on exertion",
+     "value": "1 month",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "1 month of dyspnea on exertion; she must stop halfway up a flight of stairs"
+    },
+    {
+     "line": "N3",
+     "kind": "symptom",
+     "subject": "chest pain",
+     "value": "with exertion",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "She reports chest pain with exertion"
+    },
+    {
+     "line": "N4",
+     "kind": "symptom",
+     "subject": "ankle swelling",
+     "value": "by evening",
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "Mild ankle swelling by evening"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "orthopnea",
+     "value": "two-pillow",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Two-pillow orthopnea, unchanged"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies cough, fever and palpitations"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "fever",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies cough, fever and palpitations"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "palpitations",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies cough, fever and palpitations"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "fatigue",
+     "value": "increased",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Reports increased fatigue"
+    },
+    {
+     "line": "N9",
+     "kind": "vital",
+     "subject": "spo2",
+     "value": "96%",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "SpO2 96%, BP 138/84, HR 88"
+    },
+    {
+     "line": "N9",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "138/84",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "SpO2 96%, BP 138/84, HR 88"
+    },
+    {
+     "line": "N9",
+     "kind": "vital",
+     "subject": "heart rate",
+     "value": "88",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "SpO2 96%, BP 138/84, HR 88"
+    },
+    {
+     "line": "N10",
+     "kind": "exam",
+     "subject": "heart rhythm",
+     "value": "regular",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Regular rhythm with a soft murmur"
+    },
+    {
+     "line": "N10",
+     "kind": "exam",
+     "subject": "heart murmur",
+     "value": "soft",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Regular rhythm with a soft murmur"
+    },
+    {
+     "line": "N11",
+     "kind": "exam",
+     "subject": "bibasilar crackles",
+     "value": null,
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "Bibasilar crackles"
+    },
+    {
+     "line": "N12",
+     "kind": "exam",
+     "subject": "ankle edema",
+     "value": "mild",
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "Mild bilateral ankle edema"
+    },
+    {
+     "line": "N14",
+     "kind": "result",
+     "subject": "ecg",
+     "value": "normal sinus rhythm, no acute changes",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "ECG in office: normal sinus rhythm, no acute changes"
+    },
+    {
+     "line": "N16",
+     "kind": "problem",
+     "subject": "exertional dyspnea",
+     "value": "with edema and crackles",
+     "side": null,
+     "status": "uncertain",
+     "about": "patient",
+     "quote": "Exertional dyspnea with edema and crackles, concerning for heart failure"
+    },
+    {
+     "line": "N16",
+     "kind": "problem",
+     "subject": "heart failure",
+     "value": null,
+     "side": null,
+     "status": "uncertain",
+     "about": "patient",
+     "quote": "Exertional dyspnea with edema and crackles, concerning for heart failure"
+    },
+    {
+     "line": "N17",
+     "kind": "plan",
+     "subject": "echocardiogram",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Echocardiogram ordered"
+    },
+    {
+     "line": "N18",
+     "kind": "plan",
+     "subject": "bnp",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BNP, CBC and kidney function today"
+    },
+    {
+     "line": "N18",
+     "kind": "plan",
+     "subject": "cbc",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BNP, CBC and kidney function today"
+    },
+    {
+     "line": "N18",
+     "kind": "plan",
+     "subject": "kidney function",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BNP, CBC and kidney function today"
+    },
+    {
+     "line": "N19",
+     "kind": "plan",
+     "subject": "er precautions",
+     "value": "chest pain, shortness of breath at rest, or worsening swelling",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "ER precautions given: chest pain, shortness of breath at rest, or worsening swelling"
+    }
+   ]
+  },
+  "d2778cde61b6dce9": {
+   "facts": [
+    {
+     "line": "T2",
+     "kind": "symptom",
+     "subject": "shortness of breath on exertion",
+     "value": "1 month",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "For about a month I get out of breath going up the stairs."
+    },
+    {
+     "line": "T4",
+     "kind": "symptom",
+     "subject": "chest pain",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, no chest pain at all."
+    },
+    {
+     "line": "T6",
+     "kind": "symptom",
+     "subject": "ankle swelling",
+     "value": "by the evening",
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "My ankles are a little puffy by the evening."
+    },
+    {
+     "line": "T6",
+     "kind": "social",
+     "subject": "sleeping on pillows",
+     "value": "2 pillows",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I sleep on two pillows, same as always."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "fever",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "palpitations",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "fatigue",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Yes, I'm tired a lot more."
+    },
+    {
+     "line": "T11",
+     "kind": "vital",
+     "subject": "oxygen saturation",
+     "value": "96 percent",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your oxygen is 96 percent"
+    },
+    {
+     "line": "T11",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "138/84",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "blood pressure 138 over 84"
+    },
+    {
+     "line": "T11",
+     "kind": "vital",
+     "subject": "pulse",
+     "value": "88",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "pulse 88"
+    },
+    {
+     "line": "T11",
+     "kind": "exam",
+     "subject": "heart rhythm",
+     "value": "regular",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your heart is regular"
+    },
+    {
+     "line": "T11",
+     "kind": "exam",
+     "subject": "heart murmur",
+     "value": "soft",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "there's a soft murmur"
+    },
+    {
+     "line": "T11",
+     "kind": "exam",
+     "subject": "lung crackles",
+     "value": "a few",
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "A few crackles at the bottom of both lungs."
+    },
+    {
+     "line": "T11",
+     "kind": "exam",
+     "subject": "ankle swelling",
+     "value": "mild",
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "there's mild swelling at both ankles."
+    },
+    {
+     "line": "T13",
+     "kind": "problem",
+     "subject": "heart pumping function",
+     "value": null,
+     "side": null,
+     "status": "uncertain",
+     "about": "patient",
+     "quote": "It could be. I want to check how your heart is pumping."
+    },
+    {
+     "line": "T13",
+     "kind": "plan",
+     "subject": "ecg",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "We'll do an ECG here today"
+    },
+    {
+     "line": "T13",
+     "kind": "plan",
+     "subject": "echocardiogram",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'm ordering an echocardiogram, an ultrasound of the heart."
+    },
+    {
+     "line": "T15",
+     "kind": "plan",
+     "subject": "bnp blood test",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'm also ordering blood work today: a BNP"
+    },
+    {
+     "line": "T15",
+     "kind": "plan",
+     "subject": "complete blood count",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'm also ordering blood work today: a BNP, a blood count"
+    },
+    {
+     "line": "T15",
+     "kind": "plan",
+     "subject": "kidney function test",
+     "value": "today",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "and kidney function."
+    },
+    {
+     "line": "T17",
+     "kind": "result",
+     "subject": "ecg rhythm",
+     "value": "normal rhythm",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "The ECG shows a normal rhythm"
+    },
+    {
+     "line": "T17",
+     "kind": "result",
+     "subject": "ecg acute changes",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "with no acute changes."
+    },
+    {
+     "line": "T17",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "in 2 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'd like to see you back in two weeks"
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "emergency care for chest pain",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "If you get chest pain, can't catch your breath at rest, or the swelling gets much worse, call 911 or go to the emergency room."
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "emergency care for shortness of breath at rest",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "If you get chest pain, can't catch your breath at rest, or the swelling gets much worse, call 911 or go to the emergency room."
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "emergency care for worsening swelling",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "If you get chest pain, can't catch your breath at rest, or the swelling gets much worse, call 911 or go to the emergency room."
+    }
+   ]
+  }
+ },
+ "reviews": {
+  "6da76a87af92309d": {
+   "reviews": [
+    {
+     "flag": "F1",
+     "reason": "N3 says the patient reports chest pain with exertion, but T4 explicitly states 'No, no chest pain at all.' This is a direct contradiction.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T4"
+     ],
+     "lines": [
+      "N3"
+     ],
+     "fix": "Denies chest pain with exertion."
+    },
+    {
+     "flag": "F2",
+     "reason": "T11 says 'A few crackles at the bottom of both lungs,' which is the same finding as bibasilar crackles. 'Bibasilar' means at the base of both lungs, so this is a standard clinical paraphrase.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T11"
+     ],
+     "lines": [
+      "N11"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F3",
+     "reason": "T19 says 'If you get chest pain, can't catch your breath at rest, or the swelling gets much worse, call 911 or go to the emergency room,' which is exactly what N19 documents as ER precautions.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T19"
+     ],
+     "lines": [
+      "N19"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F4",
+     "reason": "T17 says 'I'd like to see you back in two weeks to go over the echo and the blood work,' and no line in the note mentions a follow-up appointment.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T17"
+     ],
+     "lines": [],
+     "fix": "Follow up in two weeks to review echocardiogram and blood work."
+    },
+    {
+     "flag": "F5",
+     "reason": "N19 already documents 'ER precautions given: chest pain, shortness of breath at rest, or worsening swelling,' which covers the emergency care instructions from T19.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T19"
+     ],
+     "lines": [
+      "N19"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F6",
+     "reason": "T6 says 'I sleep on two pillows, same as always,' which is the standard clinical description of two-pillow orthopnea, unchanged. N5 is a correct clinical paraphrase.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T6"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F7",
+     "reason": "N11 says 'Bibasilar crackles,' which covers the crackles at the bottom of both lungs mentioned in T11.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T11"
+     ],
+     "lines": [
+      "N11"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F8",
+     "reason": "T12 shows the patient asked 'Is it my heart?' and T13 has the clinician responding 'It could be. I want to check how your heart is pumping,' indicating heart failure was discussed as a concern. N16's assessment is a reasonable clinical interpretation of this exchange.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T12",
+      "T13"
+     ],
+     "lines": [
+      "N16"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F9",
+     "reason": "N5 says 'Two-pillow orthopnea, unchanged,' which covers the patient's statement about sleeping on two pillows, same as always.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T6"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    }
+   ]
+  }
+ }
+}

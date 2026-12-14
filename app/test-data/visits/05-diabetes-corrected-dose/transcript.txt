@@ -1,0 +1,22 @@
+Dr. Rivera: Hi Ms. Ruiz, good to see you. How's the diabetes going?
+Patient: Better, I think. I've been walking after dinner most nights.
+Dr. Rivera: That's great. What are you taking for it right now?
+Patient: The metformin. 500, twice a day.
+Dr. Rivera: Twice a day, okay.
+Patient: Wait, no. They raised it last time. It's 1000 twice a day. I checked the bottle this morning because I knew you'd ask.
+Dr. Rivera: Okay, metformin 1000 milligrams twice a day. Any stomach upset with the higher dose?
+Patient: A little loose stool the first week, but that's gone now.
+Dr. Rivera: Good. Your A1c came back at 7.4, down from 8.1 in the summer.
+Patient: Oh, that's better.
+Dr. Rivera: It is. Any numbness or tingling in your feet?
+Patient: No.
+Dr. Rivera: Anything new in your family history since last time?
+Patient: Actually yes. My mother was diagnosed with breast cancer. She was 52 when they found it. She's doing treatment now.
+Dr. Rivera: I'm sorry to hear that. When was your last mammogram?
+Patient: About two years ago, I think.
+Dr. Rivera: With your mother's history, I'd like you to have a mammogram now, and we'll talk about whether you should see the genetics clinic.
+Patient: Okay.
+Dr. Rivera: Your feet look good, pulses are normal, and sensation is normal with the monofilament.
+Patient: Good.
+Dr. Rivera: We'll keep the metformin at 1000 twice a day. Repeat the A1c in three months, and I'll see you then.
+Patient: Sounds good.

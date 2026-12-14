@@ -1,0 +1,22 @@
+Dr. Rivera: Hi Priya. How's the asthma been?
+Patient: Mostly okay, but this past month I've used my rescue inhaler more, maybe three or four times a week.
+Dr. Rivera: What sets it off?
+Patient: Cold air when I run in the morning, and I had a cold two weeks ago.
+Dr. Rivera: Any waking up at night with coughing or wheezing?
+Patient: Maybe once a week.
+Dr. Rivera: Any chest pain?
+Patient: No chest pain.
+Dr. Rivera: Shortness of breath when you're resting?
+Patient: No, only when I'm running, and it gets better with the inhaler.
+Dr. Rivera: Are you still using the fluticasone spray for your nose?
+Patient: Yes, every morning, it helps my allergies.
+Dr. Rivera: Any allergies to medicines?
+Patient: None.
+Dr. Rivera: Your oxygen is 98 percent, blood pressure 118 over 76. Let me listen. A few faint wheezes at the end of breathing out, otherwise clear. Your peak flow is 380, and your best is about 450.
+Patient: So it's lower.
+Dr. Rivera: About 85 percent of your best. Because you're using the albuterol more than twice a week and waking up at night, I want to add a controller. I'll start budesonide formoterol, the Symbicort inhaler, 160 over 4.5, two puffs twice a day.
+Patient: Every day, even when I feel fine?
+Dr. Rivera: Yes, every day. Rinse your mouth after. Keep the albuterol for when you need it, two puffs as needed.
+Patient: Okay.
+Dr. Rivera: Use the albuterol 15 minutes before you run in cold air. Let's follow up in six weeks and see how you're doing.
+Patient: Thanks, Dr. Rivera.

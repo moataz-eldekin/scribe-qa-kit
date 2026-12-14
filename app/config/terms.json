@@ -1,0 +1,497 @@
+{
+  "_about": "Words that mean the same thing in a note and in a conversation. Each group maps every word or phrase on its right to the name on its left before facts are matched. Add your own. Plain code only; no model reads this file.",
+  "same": {
+    "hypertension": [
+      "htn",
+      "high blood pressure",
+      "elevated blood pressure",
+      "blood pressure is high",
+      "essential hypertension"
+    ],
+    "type 2 diabetes": [
+      "t2dm",
+      "dm2",
+      "dm",
+      "diabetes",
+      "diabetes mellitus",
+      "type 2 diabetes mellitus",
+      "diabetes type 2",
+      "sugar diabetes",
+      "high blood sugar"
+    ],
+    "hyperlipidemia": [
+      "hld",
+      "high cholesterol",
+      "elevated cholesterol",
+      "dyslipidemia",
+      "cholesterol"
+    ],
+    "shortness of breath": [
+      "sob",
+      "dyspnea",
+      "short of breath",
+      "breathlessness",
+      "trouble breathing",
+      "difficulty breathing",
+      "winded",
+      "out of breath",
+      "dyspnea on exertion",
+      "doe"
+    ],
+    "chest pain": [
+      "cp",
+      "chest discomfort",
+      "chest pressure",
+      "chest tightness",
+      "angina"
+    ],
+    "abdominal pain": [
+      "belly pain",
+      "stomach pain",
+      "stomach ache",
+      "abd pain",
+      "tummy pain"
+    ],
+    "nausea": [
+      "nauseous",
+      "queasy",
+      "sick to my stomach"
+    ],
+    "vomiting": [
+      "emesis",
+      "throwing up",
+      "threw up"
+    ],
+    "diarrhea": [
+      "loose stools",
+      "watery stools",
+      "loose stool"
+    ],
+    "constipation": [
+      "hard stools"
+    ],
+    "headache": [
+      "ha",
+      "headaches",
+      "head pain",
+      "migraine headache"
+    ],
+    "dizziness": [
+      "dizzy",
+      "lightheaded",
+      "lightheadedness",
+      "vertigo"
+    ],
+    "fatigue": [
+      "tired",
+      "tiredness",
+      "low energy",
+      "exhausted",
+      "exhaustion"
+    ],
+    "fever": [
+      "febrile",
+      "fevers"
+    ],
+    "chills": [
+      "rigors"
+    ],
+    "cough": [
+      "coughing"
+    ],
+    "sore throat": [
+      "pharyngitis",
+      "throat pain"
+    ],
+    "back pain": [
+      "low back pain",
+      "lbp",
+      "lumbar pain",
+      "lower back pain"
+    ],
+    "knee pain": [
+      "knee ache"
+    ],
+    "ankle swelling": [
+      "leg swelling",
+      "edema",
+      "pedal edema",
+      "swollen ankles",
+      "swelling in the ankles",
+      "lower extremity edema"
+    ],
+    "palpitations": [
+      "heart racing",
+      "racing heart",
+      "fluttering",
+      "skipped beats"
+    ],
+    "depression": [
+      "depressed",
+      "low mood",
+      "mdd",
+      "major depressive disorder"
+    ],
+    "anxiety": [
+      "anxious",
+      "gad",
+      "generalized anxiety disorder"
+    ],
+    "insomnia": [
+      "trouble sleeping",
+      "can't sleep",
+      "poor sleep",
+      "difficulty sleeping"
+    ],
+    "gastroesophageal reflux": [
+      "gerd",
+      "reflux",
+      "heartburn",
+      "acid reflux"
+    ],
+    "urinary tract infection": [
+      "uti",
+      "bladder infection"
+    ],
+    "chronic kidney disease": [
+      "ckd",
+      "kidney disease"
+    ],
+    "congestive heart failure": [
+      "chf",
+      "heart failure",
+      "hfref",
+      "hfpef"
+    ],
+    "atrial fibrillation": [
+      "afib",
+      "a-fib",
+      "af"
+    ],
+    "coronary artery disease": [
+      "cad"
+    ],
+    "chronic obstructive pulmonary disease": [
+      "copd",
+      "emphysema"
+    ],
+    "asthma": [
+      "reactive airway disease"
+    ],
+    "osteoarthritis": [
+      "oa",
+      "arthritis",
+      "wear and tear arthritis",
+      "degenerative joint disease",
+      "djd"
+    ],
+    "obesity": [
+      "overweight"
+    ],
+    "smoking": [
+      "tobacco",
+      "tobacco use",
+      "smoker",
+      "cigarettes",
+      "cigarette smoking",
+      "nicotine"
+    ],
+    "alcohol": [
+      "etoh",
+      "alcohol use",
+      "drinking",
+      "drinks",
+      "beer",
+      "wine"
+    ],
+    "blood pressure": [
+      "bp"
+    ],
+    "heart rate": [
+      "hr",
+      "pulse"
+    ],
+    "oxygen saturation": [
+      "spo2",
+      "o2 sat",
+      "oxygen",
+      "pulse ox"
+    ],
+    "respiratory rate": [
+      "rr"
+    ],
+    "weight": [
+      "wt",
+      "weighs"
+    ],
+    "hemoglobin a1c": [
+      "a1c",
+      "hba1c",
+      "hemoglobin a1c level",
+      "sugar average"
+    ],
+    "basic metabolic panel": [
+      "bmp",
+      "chem 7",
+      "chemistry panel"
+    ],
+    "comprehensive metabolic panel": [
+      "cmp"
+    ],
+    "complete blood count": [
+      "cbc",
+      "blood count"
+    ],
+    "lipid panel": [
+      "lipids",
+      "cholesterol panel",
+      "fasting lipids"
+    ],
+    "thyroid stimulating hormone": [
+      "tsh",
+      "thyroid test",
+      "thyroid levels"
+    ],
+    "urinalysis": [
+      "ua",
+      "urine test"
+    ],
+    "electrocardiogram": [
+      "ecg",
+      "ekg"
+    ],
+    "x-ray": [
+      "xray",
+      "radiograph",
+      "x ray"
+    ],
+    "magnetic resonance imaging": [
+      "mri"
+    ],
+    "physical therapy": [
+      "pt referral",
+      "physio",
+      "physiotherapy"
+    ],
+    "follow-up visit": [
+      "follow-up",
+      "follow up",
+      "recheck",
+      "return visit",
+      "return to clinic",
+      "rtc",
+      "come back",
+      "see you back",
+      "next visit",
+      "follow-up appointment"
+    ],
+    "drug allergies": [
+      "nkda",
+      "no known drug allergies",
+      "medication allergies",
+      "nka",
+      "no known allergies",
+      "drug allergy"
+    ],
+    "metformin": [
+      "glucophage"
+    ],
+    "lisinopril": [
+      "zestril",
+      "prinivil"
+    ],
+    "atorvastatin": [
+      "lipitor"
+    ],
+    "amlodipine": [
+      "norvasc"
+    ],
+    "losartan": [
+      "cozaar"
+    ],
+    "hydrochlorothiazide": [
+      "hctz",
+      "water pill"
+    ],
+    "levothyroxine": [
+      "synthroid"
+    ],
+    "sertraline": [
+      "zoloft"
+    ],
+    "escitalopram": [
+      "lexapro"
+    ],
+    "fluoxetine": [
+      "prozac"
+    ],
+    "albuterol": [
+      "ventolin",
+      "proair",
+      "rescue inhaler"
+    ],
+    "omeprazole": [
+      "prilosec"
+    ],
+    "ibuprofen": [
+      "advil",
+      "motrin"
+    ],
+    "acetaminophen": [
+      "tylenol",
+      "paracetamol"
+    ],
+    "naproxen": [
+      "aleve"
+    ],
+    "amoxicillin": [
+      "amoxil"
+    ],
+    "amoxicillin-clavulanate": [
+      "augmentin"
+    ],
+    "penicillin": [
+      "pcn"
+    ],
+    "sulfa drugs": [
+      "sulfa",
+      "sulfamethoxazole",
+      "bactrim"
+    ],
+    "aspirin": [
+      "asa",
+      "baby aspirin"
+    ],
+    "insulin glargine": [
+      "lantus",
+      "basaglar",
+      "long-acting insulin"
+    ],
+    "semaglutide": [
+      "ozempic",
+      "wegovy"
+    ],
+    "empagliflozin": [
+      "jardiance"
+    ],
+    "apixaban": [
+      "eliquis"
+    ],
+    "warfarin": [
+      "coumadin"
+    ],
+    "furosemide": [
+      "lasix"
+    ],
+    "prednisone": [
+      "steroid",
+      "steroids"
+    ],
+    "cephalexin": [
+      "keflex"
+    ],
+    "azithromycin": [
+      "zithromax",
+      "z-pak",
+      "zpack"
+    ],
+    "gabapentin": [
+      "neurontin"
+    ],
+    "montelukast": [
+      "singulair"
+    ],
+    "fluticasone": [
+      "flonase"
+    ],
+    "cetirizine": [
+      "zyrtec"
+    ],
+    "nasal congestion": [
+      "stuffy nose",
+      "sinus congestion",
+      "blocked nose"
+    ],
+    "wheezing": [
+      "wheeze",
+      "wheezes",
+      "wheezy"
+    ],
+    "tympanic membrane": [
+      "eardrum",
+      "ear drum",
+      "tms",
+      "tympanic membranes"
+    ],
+    "throat": [
+      "pharynx",
+      "oropharynx",
+      "pharyngeal"
+    ],
+    "redness": [
+      "erythema",
+      "erythematous"
+    ],
+    "sinusitis": [
+      "sinus infection",
+      "rhinosinusitis"
+    ],
+    "otitis media": [
+      "middle ear infection",
+      "ear infection"
+    ]
+  },
+  "_generic": "Words too common to match two facts on their own.",
+  "generic": [
+    "pain",
+    "test",
+    "tests",
+    "visit",
+    "level",
+    "levels",
+    "medication",
+    "medicine",
+    "history",
+    "problem",
+    "issue",
+    "dose",
+    "daily",
+    "chronic",
+    "acute",
+    "mild",
+    "moderate",
+    "severe",
+    "of",
+    "the",
+    "a",
+    "an",
+    "and",
+    "in",
+    "on",
+    "with",
+    "to",
+    "for",
+    "at",
+    "my",
+    "her",
+    "his",
+    "their",
+    "your",
+    "left",
+    "right",
+    "bilateral",
+    "both",
+    "side",
+    "new",
+    "current",
+    "prior",
+    "past",
+    "known",
+    "intermittent",
+    "occasional",
+    "recent",
+    "referral",
+    "clinic",
+    "appointment"
+  ]
+}

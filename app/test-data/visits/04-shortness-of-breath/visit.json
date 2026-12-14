@@ -1,0 +1,8 @@
+{
+  "title": "Shortness of breath",
+  "description": "The patient clearly denies chest pain; the note says she reports chest pain on exertion. The follow-up visit in 2 weeks is left out. 'Dyspnea on exertion' for 'out of breath on the stairs' must not be flagged.",
+  "patient": { "name": "Dorothy Price", "age": 67, "sex": "female" },
+  "visit": { "date": "2026-12-04", "setting": "Shortness of breath on exertion" },
+  "scribe": "Scribe C",
+  "tests": "Denies turned into reports, missed follow-up"
+}

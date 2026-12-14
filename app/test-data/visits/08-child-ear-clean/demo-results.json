@@ -1,0 +1,657 @@
+{
+ "chunks": {
+  "025a8f75c2905f3c": {
+   "facts": [
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "age",
+     "value": "6",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Noah is a 6-year-old boy"
+    },
+    {
+     "line": "N2",
+     "kind": "identity",
+     "subject": "sex",
+     "value": "male",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "6-year-old boy"
+    },
+    {
+     "line": "N2",
+     "kind": "symptom",
+     "subject": "fever",
+     "value": "2 days, maximum 102 F",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "2 days of fever, maximum 102 F"
+    },
+    {
+     "line": "N2",
+     "kind": "symptom",
+     "subject": "ear tugging",
+     "value": "2 days",
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "tugging at the right ear"
+    },
+    {
+     "line": "N3",
+     "kind": "symptom",
+     "subject": "ear pain",
+     "value": null,
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "the right ear hurts"
+    },
+    {
+     "line": "N4",
+     "kind": "symptom",
+     "subject": "rhinorrhea",
+     "value": "about a week",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Rhinorrhea for about a week"
+    },
+    {
+     "line": "N4",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "a mild cough"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "fluid intake",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Taking fluids well"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "appetite",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "decreased appetite"
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "urine output",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "urine output normal"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "vomiting",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No vomiting"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "rash",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "rash or neck stiffness"
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "neck stiffness",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No vomiting, rash or neck stiffness"
+    },
+    {
+     "line": "N7",
+     "kind": "history",
+     "subject": "ear infection",
+     "value": "1, at age 3",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "One prior ear infection at age 3"
+    },
+    {
+     "line": "N8",
+     "kind": "allergy",
+     "subject": "drug allergy",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No known drug allergies"
+    },
+    {
+     "line": "N10",
+     "kind": "vital",
+     "subject": "weight",
+     "value": "22 kg",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Weight 22 kg"
+    },
+    {
+     "line": "N11",
+     "kind": "vital",
+     "subject": "temperature",
+     "value": "101.6 F",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Temperature 101.6 F"
+    },
+    {
+     "line": "N12",
+     "kind": "exam",
+     "subject": "tympanic membrane",
+     "value": "normal",
+     "side": "left",
+     "status": "present",
+     "about": "patient",
+     "quote": "Left tympanic membrane normal"
+    },
+    {
+     "line": "N13",
+     "kind": "exam",
+     "subject": "tympanic membrane",
+     "value": "erythematous and bulging",
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "Right tympanic membrane erythematous and bulging"
+    },
+    {
+     "line": "N14",
+     "kind": "exam",
+     "subject": "pharyngeal erythema",
+     "value": "mild",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Mild pharyngeal erythema"
+    },
+    {
+     "line": "N15",
+     "kind": "exam",
+     "subject": "lungs",
+     "value": "clear",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Lungs clear"
+    },
+    {
+     "line": "N16",
+     "kind": "exam",
+     "subject": "neck",
+     "value": "supple",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Neck supple"
+    },
+    {
+     "line": "N18",
+     "kind": "problem",
+     "subject": "acute otitis media",
+     "value": null,
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "Acute otitis media, right ear"
+    },
+    {
+     "line": "N20",
+     "kind": "plan",
+     "subject": "amoxicillin",
+     "value": "990 mg twice daily for 10 days",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Amoxicillin 90 mg/kg/day divided twice daily (990 mg twice daily) for 10 days"
+    },
+    {
+     "line": "N21",
+     "kind": "plan",
+     "subject": "acetaminophen",
+     "value": "as needed for pain or fever, dosed by weight",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Acetaminophen or ibuprofen as needed for pain or fever"
+    },
+    {
+     "line": "N21",
+     "kind": "plan",
+     "subject": "ibuprofen",
+     "value": "as needed for pain or fever, dosed by weight",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Acetaminophen or ibuprofen as needed for pain or fever"
+    },
+    {
+     "line": "N22",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "if not improving in 48 to 72 hours",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Return if not improving in 48 to 72 hours"
+    }
+   ]
+  },
+  "35939d517c6572ae": {
+   "facts": [
+    {
+     "line": "T2",
+     "kind": "symptom",
+     "subject": "fever",
+     "value": "2 days, up to 102",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "He's had a fever for two days, up to 102"
+    },
+    {
+     "line": "T2",
+     "kind": "symptom",
+     "subject": "ear pulling",
+     "value": null,
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "he keeps pulling at his right ear"
+    },
+    {
+     "line": "T4",
+     "kind": "symptom",
+     "subject": "ear pain",
+     "value": null,
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "Yeah. This one."
+    },
+    {
+     "line": "T6",
+     "kind": "symptom",
+     "subject": "runny nose",
+     "value": "since last week",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "A runny nose since last week"
+    },
+    {
+     "line": "T6",
+     "kind": "symptom",
+     "subject": "cough",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "a little cough"
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "drinking",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Drinking fine"
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "eating",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "not eating much"
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "urination",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "He's peeing normally"
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "vomiting",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, none of that."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "rash",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, none of that."
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "stiff neck",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, none of that."
+    },
+    {
+     "line": "T12",
+     "kind": "allergy",
+     "subject": "medicine allergy",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No allergies to any medicines."
+    },
+    {
+     "line": "T14",
+     "kind": "history",
+     "subject": "ear infection",
+     "value": "1, when he was three",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "One, when he was three."
+    },
+    {
+     "line": "T15",
+     "kind": "vital",
+     "subject": "weight",
+     "value": "22 kilos",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "He weighs 22 kilos today"
+    },
+    {
+     "line": "T15",
+     "kind": "vital",
+     "subject": "temperature",
+     "value": "101.6",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "his temperature is 101.6"
+    },
+    {
+     "line": "T15",
+     "kind": "exam",
+     "subject": "ear exam",
+     "value": null,
+     "side": "left",
+     "status": "absent",
+     "about": "patient",
+     "quote": "The left ear looks normal."
+    },
+    {
+     "line": "T15",
+     "kind": "exam",
+     "subject": "eardrum",
+     "value": "red and bulging",
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "The right eardrum is red and bulging."
+    },
+    {
+     "line": "T15",
+     "kind": "exam",
+     "subject": "throat",
+     "value": "a little red",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Throat is a little red."
+    },
+    {
+     "line": "T15",
+     "kind": "exam",
+     "subject": "lungs",
+     "value": "clear",
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Lungs are clear"
+    },
+    {
+     "line": "T15",
+     "kind": "exam",
+     "subject": "neck",
+     "value": "moves freely",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "his neck moves freely"
+    },
+    {
+     "line": "T17",
+     "kind": "problem",
+     "subject": "middle ear infection",
+     "value": null,
+     "side": "right",
+     "status": "present",
+     "about": "patient",
+     "quote": "Yes, a right middle ear infection."
+    },
+    {
+     "line": "T17",
+     "kind": "plan",
+     "subject": "amoxicillin",
+     "value": "990 milligrams twice a day, for 10 days",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'll prescribe amoxicillin. The dose is 90 milligrams per kilo per day, split into two doses, so that's 990 milligrams twice a day, for ten days."
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "acetaminophen",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "You can give acetaminophen or ibuprofen for pain and fever, by his weight on the box."
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "ibuprofen",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "You can give acetaminophen or ibuprofen for pain and fever, by his weight on the box."
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "in 48 to 72 hours",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "If he's not better in 48 to 72 hours, or the fever goes over 104, or he seems very sick, bring him back."
+    }
+   ]
+  }
+ },
+ "reviews": {
+  "086b43fa52a20809": {
+   "reviews": [
+    {
+     "flag": "F1",
+     "reason": "T11 asks about medicine allergies and T12 answers 'No allergies to any medicines,' which matches N8 'No known drug allergies.'",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T11",
+      "T12"
+     ],
+     "lines": [
+      "N8"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F2",
+     "reason": "N15 says 'Lungs clear' and T15 says 'Lungs are clear.' The flag claims a conflict but the note and visit agree.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T15"
+     ],
+     "lines": [
+      "N15"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F3",
+     "reason": "T6 says 'A runny nose since last week, a little cough,' which matches N4 'Rhinorrhea for about a week with a mild cough.' Rhinorrhea is the clinical term for runny nose.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T6"
+     ],
+     "lines": [
+      "N4"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F4",
+     "reason": "T8 says 'Drinking fine,' which matches 'Taking fluids well' in N5.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T8"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F5",
+     "reason": "T8 says 'He's peeing normally,' which matches 'urine output normal' in N5.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T8"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F6",
+     "reason": "T13 asks 'Has he had ear infections before?' and T14 answers 'One, when he was three,' which matches N7 'One prior ear infection at age 3.' There is no conflict.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T13",
+      "T14"
+     ],
+     "lines": [
+      "N7"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F7",
+     "reason": "N4 says 'Rhinorrhea for about a week with a mild cough,' which covers T6's 'A runny nose since last week, a little cough.' Rhinorrhea is the clinical term for runny nose.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T6"
+     ],
+     "lines": [
+      "N4"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F8",
+     "reason": "N5 says 'Taking fluids well with decreased appetite; urine output normal,' which covers T8's 'Drinking fine, not eating much. He's peeing normally.'",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T8"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F9",
+     "reason": "T8 says 'not eating much,' which matches 'decreased appetite' in N5.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T8"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    }
+   ]
+  }
+ }
+}

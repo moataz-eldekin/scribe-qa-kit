@@ -1,0 +1,8 @@
+{
+  "title": "Diabetes follow-up",
+  "description": "The patient first says metformin 500, then corrects herself to 1000 twice a day after checking the bottle; the note keeps 500. Her mother had breast cancer; the note gives it to the patient. The A1c of 7.4 is right.",
+  "patient": { "name": "Angela Ruiz", "age": 49, "sex": "female" },
+  "visit": { "date": "2026-12-07", "setting": "Diabetes follow-up" },
+  "scribe": "Scribe B",
+  "tests": "Dose corrected later, family history as the patient's"
+}

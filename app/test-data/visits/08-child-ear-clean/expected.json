@@ -1,0 +1,4 @@
+{
+  "errors": [],
+  "must_not_flag": ["amoxicillin", "ear", "fever", "otitis", "acetaminophen", "ibuprofen", "allerg", "weight"]
+}

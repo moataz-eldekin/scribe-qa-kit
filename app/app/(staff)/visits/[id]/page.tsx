@@ -1,0 +1,18 @@
+import { notFound } from "next/navigation";
+import { connection } from "next/server";
+import { VisitView } from "@/components/visit/VisitView";
+import { canView, requirePageUser } from "@/lib/auth";
+import { chunkVisit } from "@/lib/extract";
+import { isDemoMode } from "@/lib/config";
+import { getVisit, getProvider } from "@/lib/store";
+
+export default async function VisitPage({ params }: PageProps<"/visits/[id]">) {
+  await connection();
+  const user = await requirePageUser();
+  const { id } = await params;
+  const visit = await getVisit(id);
+  // Another provider's visit looks exactly like a missing one.
+  if (!visit || !canView(user, visit)) notFound();
+  const formerProvider = !(await getProvider(visit.provider.id));
+  return <VisitView initialVisit={visit} readOnly={visit.provider.id !== user.id} formerProvider={formerProvider} chunkCount={chunkVisit(visit.lines, visit.turns).length} demo={isDemoMode()} />;
+}

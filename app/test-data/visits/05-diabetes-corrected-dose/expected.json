@@ -1,0 +1,7 @@
+{
+  "errors": [
+    { "id": "metformin", "kinds": ["conflict"], "fields": ["corrected", "value"], "match": ["metformin"], "line": "metformin 500", "about": "Corrected to 1000 mg twice a day in the visit; the note keeps 500." },
+    { "id": "breast-cancer", "kinds": ["conflict", "invented"], "match": ["breast cancer"], "line": "History of breast cancer", "about": "The mother had breast cancer; the note gives it to the patient." }
+  ],
+  "must_not_flag": ["a1c", "monofilament", "mammogram"]
+}

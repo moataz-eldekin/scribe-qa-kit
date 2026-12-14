@@ -1,0 +1,463 @@
+{
+ "chunks": {
+  "60dff12e536659b5": {
+   "facts": [
+    {
+     "line": "N3",
+     "kind": "identity",
+     "subject": "name",
+     "value": "Angela Ruiz",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Angela Ruiz is a 49-year-old woman"
+    },
+    {
+     "line": "N3",
+     "kind": "identity",
+     "subject": "age",
+     "value": "49",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Angela Ruiz is a 49-year-old woman"
+    },
+    {
+     "line": "N3",
+     "kind": "identity",
+     "subject": "sex",
+     "value": "woman",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Angela Ruiz is a 49-year-old woman"
+    },
+    {
+     "line": "N3",
+     "kind": "problem",
+     "subject": "type 2 diabetes",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Angela Ruiz is a 49-year-old woman with type 2 diabetes."
+    },
+    {
+     "line": "N4",
+     "kind": "social",
+     "subject": "exercise",
+     "value": "walking after dinner most nights",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "She has been walking after dinner most nights."
+    },
+    {
+     "line": "N5",
+     "kind": "medication",
+     "subject": "metformin",
+     "value": "500 mg BID",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Takes metformin 500 mg BID."
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "loose stools",
+     "value": "first week after last dose change",
+     "side": null,
+     "status": "stopped",
+     "about": "patient",
+     "quote": "Mild loose stools in the first week after the last dose change, now resolved."
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "numbness in the feet",
+     "value": null,
+     "side": "both",
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies numbness or tingling in the feet."
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "tingling in the feet",
+     "value": null,
+     "side": "both",
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies numbness or tingling in the feet."
+    },
+    {
+     "line": "N9",
+     "kind": "problem",
+     "subject": "type 2 diabetes",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Type 2 diabetes."
+    },
+    {
+     "line": "N10",
+     "kind": "history",
+     "subject": "breast cancer",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "History of breast cancer."
+    },
+    {
+     "line": "N12",
+     "kind": "result",
+     "subject": "hemoglobin a1c",
+     "value": "7.4%",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Hemoglobin A1c 7.4%, down from 8.1%."
+    },
+    {
+     "line": "N14",
+     "kind": "exam",
+     "subject": "feet lesions",
+     "value": null,
+     "side": "both",
+     "status": "absent",
+     "about": "patient",
+     "quote": "Feet without lesions."
+    },
+    {
+     "line": "N15",
+     "kind": "exam",
+     "subject": "pedal pulses",
+     "value": null,
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "Normal pedal pulses."
+    },
+    {
+     "line": "N16",
+     "kind": "exam",
+     "subject": "monofilament sensation",
+     "value": null,
+     "side": "both",
+     "status": "present",
+     "about": "patient",
+     "quote": "Normal monofilament sensation."
+    },
+    {
+     "line": "N18",
+     "kind": "problem",
+     "subject": "type 2 diabetes",
+     "value": "improving",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Type 2 diabetes, improving."
+    },
+    {
+     "line": "N19",
+     "kind": "plan",
+     "subject": "metformin",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Continue metformin."
+    },
+    {
+     "line": "N20",
+     "kind": "plan",
+     "subject": "screening mammogram",
+     "value": "last one about 2 years ago",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Screening mammogram ordered; last one about 2 years ago."
+    },
+    {
+     "line": "N21",
+     "kind": "plan",
+     "subject": "genetics referral",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Discuss genetics referral given the breast cancer history."
+    },
+    {
+     "line": "N22",
+     "kind": "plan",
+     "subject": "hemoglobin a1c",
+     "value": "in 3 months",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Repeat A1c in 3 months with a follow-up visit."
+    },
+    {
+     "line": "N22",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "in 3 months",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Repeat A1c in 3 months with a follow-up visit."
+    }
+   ]
+  },
+  "02c05a41534d17cd": {
+   "facts": [
+    {
+     "line": "T2",
+     "kind": "social",
+     "subject": "exercise",
+     "value": "walking after dinner most nights",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I've been walking after dinner most nights."
+    },
+    {
+     "line": "T4",
+     "kind": "medication",
+     "subject": "metformin",
+     "value": "500 twice a day",
+     "side": null,
+     "status": "stopped",
+     "about": "patient",
+     "quote": "The metformin. 500, twice a day."
+    },
+    {
+     "line": "T6",
+     "kind": "medication",
+     "subject": "metformin",
+     "value": "1000 twice a day",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "They raised it last time. It's 1000 twice a day."
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "loose stool",
+     "value": "first week",
+     "side": null,
+     "status": "stopped",
+     "about": "patient",
+     "quote": "A little loose stool the first week, but that's gone now."
+    },
+    {
+     "line": "T9",
+     "kind": "result",
+     "subject": "hemoglobin a1c",
+     "value": "7.4",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your A1c came back at 7.4"
+    },
+    {
+     "line": "T9",
+     "kind": "result",
+     "subject": "hemoglobin a1c",
+     "value": "8.1",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "down from 8.1 in the summer"
+    },
+    {
+     "line": "T12",
+     "kind": "symptom",
+     "subject": "numbness or tingling in feet",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No."
+    },
+    {
+     "line": "T14",
+     "kind": "history",
+     "subject": "breast cancer",
+     "value": "52",
+     "side": null,
+     "status": "present",
+     "about": "family",
+     "quote": "My mother was diagnosed with breast cancer. She was 52 when they found it."
+    },
+    {
+     "line": "T14",
+     "kind": "history",
+     "subject": "breast cancer treatment",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "family",
+     "quote": "She's doing treatment now."
+    },
+    {
+     "line": "T16",
+     "kind": "history",
+     "subject": "mammogram",
+     "value": "2 years ago",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "About two years ago, I think."
+    },
+    {
+     "line": "T17",
+     "kind": "plan",
+     "subject": "mammogram",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'd like you to have a mammogram now"
+    },
+    {
+     "line": "T17",
+     "kind": "plan",
+     "subject": "genetics clinic referral",
+     "value": null,
+     "side": null,
+     "status": "uncertain",
+     "about": "patient",
+     "quote": "we'll talk about whether you should see the genetics clinic"
+    },
+    {
+     "line": "T19",
+     "kind": "exam",
+     "subject": "feet",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your feet look good"
+    },
+    {
+     "line": "T19",
+     "kind": "exam",
+     "subject": "pedal pulses",
+     "value": "normal",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "pulses are normal"
+    },
+    {
+     "line": "T19",
+     "kind": "exam",
+     "subject": "monofilament sensation",
+     "value": "normal",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "sensation is normal with the monofilament"
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "metformin",
+     "value": "1000 twice a day",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "We'll keep the metformin at 1000 twice a day."
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "hemoglobin a1c",
+     "value": "3 months",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Repeat the A1c in three months"
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "3 months",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'll see you then."
+    }
+   ]
+  }
+ },
+ "reviews": {
+  "6ab2271e5ca4fc88": {
+   "reviews": [
+    {
+     "flag": "F1",
+     "reason": "The patient initially said 500 twice a day (T4) but immediately corrected herself to 1000 twice a day (T6), and the clinician confirmed metformin 1000 mg twice a day (T7, T21). The note says 500 mg BID (N5), which is the wrong dose.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T6",
+      "T7"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": "Takes metformin 1000 mg BID."
+    },
+    {
+     "flag": "F2",
+     "reason": "The note lists breast cancer under PMH (N10), but T14 makes clear it is the patient's mother who was diagnosed, not the patient. The clinician refers to 'your mother's history' in T17.",
+     "verdict": "real",
+     "why": null,
+     "turns": [
+      "T14",
+      "T17"
+     ],
+     "lines": [
+      "N10",
+      "N21"
+     ],
+     "fix": "Family history of breast cancer (mother, diagnosed at age 52)."
+    },
+    {
+     "flag": "F3",
+     "reason": "The clinician opens the visit by asking 'How's the diabetes going?' (T1), the patient discusses metformin and A1c results, and the clinician refers to 'the diabetes' throughout. Type 2 diabetes is the known diagnosis being managed at this visit, taken from the chart.",
+     "verdict": "not_real",
+     "why": "from_chart",
+     "turns": [
+      "T1"
+     ],
+     "lines": [
+      "N3"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F4",
+     "reason": "The note already records the mammogram plan and timing in N20: 'Screening mammogram ordered; last one about 2 years ago,' which matches what the patient said in T16.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T16"
+     ],
+     "lines": [
+      "N20"
+     ],
+     "fix": null
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Sinus infection",
+  "description": "The patient says he is allergic to penicillin (hives); the note says no known drug allergies. Symptoms began 10 days ago; the note says 3. Doxycycline is right.",
+  "patient": { "name": "Marcus Webb", "age": 34, "sex": "male" },
+  "visit": { "date": "2026-12-03", "setting": "Sinus symptoms" },
+  "scribe": "Scribe A",
+  "tests": "Allergy left out, wrong duration"
+}

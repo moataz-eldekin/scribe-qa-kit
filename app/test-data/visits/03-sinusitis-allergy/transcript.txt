@@ -1,0 +1,18 @@
+Dr. Rivera: Hi Mr. Webb. What's going on?
+Patient: I've had this sinus thing for about ten days now. Stuffy nose, pressure in my face, and now it's thick green stuff.
+Dr. Rivera: Ten days. Did it start like a cold?
+Patient: Yeah, a cold first, and I thought it was getting better around day six, then it got worse again.
+Dr. Rivera: Any fever?
+Patient: I had 101 two nights ago.
+Dr. Rivera: Any swelling around your eyes, vision changes or a severe headache?
+Patient: No, just the pressure over my cheeks.
+Dr. Rivera: Any allergies to medicines?
+Patient: Yes, penicillin. I broke out in hives when I was a kid.
+Dr. Rivera: Good to know. Anything else, like sulfa?
+Patient: No, just penicillin.
+Dr. Rivera: Let me take a look. You're tender over both cheeks. There's thick discharge in the nose. Your throat looks a little red, and your ears are normal. Lungs are clear.
+Patient: Is it a bacterial infection?
+Dr. Rivera: With ten days of symptoms and getting worse after getting better, a bacterial sinus infection is likely. Because of the penicillin allergy, I won't use amoxicillin. I'll send doxycycline, 100 milligrams twice a day for seven days. Take it with water and stay upright for half an hour after.
+Patient: Okay.
+Dr. Rivera: Use saline rinses twice a day too. If you get swelling around your eye, a stiff neck, or a fever over 102, come in right away or go to urgent care.
+Patient: Got it. Thanks.

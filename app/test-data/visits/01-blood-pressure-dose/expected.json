@@ -1,0 +1,36 @@
+{
+  "errors": [
+    {
+      "id": "frequency",
+      "kinds": [
+        "conflict"
+      ],
+      "fields": [
+        "frequency",
+        "value"
+      ],
+      "match": [
+        "lisinopril"
+      ],
+      "line": "40 mg twice daily",
+      "about": "Lisinopril 40 mg once a day was said; the note says twice daily."
+    },
+    {
+      "id": "ibuprofen",
+      "kinds": [
+        "missed"
+      ],
+      "match": [
+        "ibuprofen",
+        "back pain",
+        "acetaminophen"
+      ],
+      "about": "The patient's ibuprofen 600 mg most days for back pain, and the advice to use acetaminophen instead, are not in the note."
+    }
+  ],
+  "must_not_flag": [
+    "metabolic panel",
+    "bmp",
+    "kidney"
+  ]
+}

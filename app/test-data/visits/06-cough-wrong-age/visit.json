@@ -1,0 +1,8 @@
+{
+  "title": "Cough",
+  "description": "The patient is 54 (entered and said); the note says 45. The note adds a 20-year, pack-a-day smoking history nobody mentioned. The chest X-ray and the benzonatate are right.",
+  "patient": { "name": "James Holloway", "age": 54, "sex": "male" },
+  "visit": { "date": "2026-12-08", "setting": "Cough" },
+  "scribe": "Scribe C",
+  "tests": "Wrong age, invented smoking history"
+}

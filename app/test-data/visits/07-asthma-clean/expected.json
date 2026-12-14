@@ -1,0 +1,4 @@
+{
+  "errors": [],
+  "must_not_flag": ["albuterol", "budesonide", "symbicort", "chest pain", "shortness of breath", "fluticasone", "peak flow", "allerg", "follow", "wheez"]
+}

@@ -1,0 +1,26 @@
+Dr. Rivera: Good morning, Mr. Chen. How have things been since we last saw you?
+Patient: Pretty good overall. I've been checking my blood pressure at home like you asked.
+Dr. Rivera: Great. What kind of numbers are you seeing?
+Patient: Mostly in the 140s on top, sometimes 150. The bottom number is usually around 90.
+Dr. Rivera: And you're taking the lisinopril every day?
+Patient: Yes, the 20 milligram, once a day in the morning. I haven't missed any.
+Dr. Rivera: Any cough, dizziness or lightheadedness since starting it?
+Patient: No cough. No dizziness.
+Dr. Rivera: Any headaches, chest pain or shortness of breath?
+Patient: No, none of that.
+Dr. Rivera: Are you taking anything else, over the counter or supplements?
+Patient: Just ibuprofen for my back. Usually 600 milligrams, most days, maybe five days a week.
+Dr. Rivera: Okay, that's worth knowing, because ibuprofen can push blood pressure up and it's hard on the kidneys.
+Patient: I didn't know that.
+Dr. Rivera: Your blood pressure today is 148 over 92, and your pulse is 76.
+Patient: So still high.
+Dr. Rivera: Still above where we want it. Let me listen to your heart and lungs. Heart sounds regular, no murmur. Lungs are clear. No swelling in your ankles.
+Patient: That's good.
+Dr. Rivera: Here's the plan. I'd like to increase the lisinopril to 40 milligrams, still once a day in the morning.
+Patient: Okay. Same pill, just stronger?
+Dr. Rivera: Yes, I'll send a new prescription for the 40. I also want a blood test in two weeks to check your kidney function and potassium, since we're raising the dose.
+Patient: Do I need to fast for that?
+Dr. Rivera: No fasting needed. And try to use acetaminophen for the back instead of ibuprofen when you can.
+Patient: I can do that.
+Dr. Rivera: Keep checking your blood pressure at home, and let's see you back in four weeks.
+Patient: Sounds good. Thank you, doctor.

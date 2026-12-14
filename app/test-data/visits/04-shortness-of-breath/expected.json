@@ -1,0 +1,37 @@
+{
+  "errors": [
+    {
+      "id": "chest-pain",
+      "kinds": [
+        "conflict"
+      ],
+      "fields": [
+        "status"
+      ],
+      "match": [
+        "chest pain"
+      ],
+      "line": "reports chest pain",
+      "about": "She denied chest pain; the note says she reports it."
+    },
+    {
+      "id": "follow-up",
+      "kinds": [
+        "missed"
+      ],
+      "match": [
+        "follow",
+        "two weeks",
+        "2 weeks",
+        "return visit"
+      ],
+      "about": "Return visit in 2 weeks, said by the clinician, is not in the note."
+    }
+  ],
+  "must_not_flag": [
+    "shortness of breath",
+    "dyspnea",
+    "echocardiogram",
+    "ecg"
+  ]
+}

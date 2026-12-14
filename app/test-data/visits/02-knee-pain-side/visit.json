@@ -1,0 +1,8 @@
+{
+  "title": "Knee pain",
+  "description": "The visit is about the left knee; the HPI says the right. The note adds a positive Lachman test nobody did. The X-ray and ibuprofen plan are right.",
+  "patient": { "name": "Linda Okafor", "age": 58, "sex": "female" },
+  "visit": { "date": "2026-12-02", "setting": "Knee pain" },
+  "scribe": "Scribe B",
+  "tests": "Wrong side, invented exam"
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Child's ear infection (correct note)",
+  "description": "A correct note, reworded from the visit, where the mother does most of the talking: fever and ear tugging, the amoxicillin dose by weight, when to come back. Nothing should be flagged high or medium.",
+  "patient": { "name": "Noah Bennett", "age": 6, "sex": "male" },
+  "visit": { "date": "2026-12-10", "setting": "Ear pain" },
+  "scribe": "Scribe B",
+  "tests": "Correct note, parent speaking, reworded"
+}

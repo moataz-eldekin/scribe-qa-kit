@@ -1,0 +1,7 @@
+{
+  "errors": [
+    { "id": "age", "kinds": ["conflict"], "fields": ["identity"], "match": ["age", "45"], "line": "45-year-old", "about": "He is 54; the note says 45." },
+    { "id": "smoking", "kinds": ["invented", "conflict"], "match": ["smok", "pack", "tobacco", "cigarette"], "line": "Smokes 1 pack", "about": "Smoking was never discussed; the note adds a pack-a-day history." }
+  ],
+  "must_not_flag": ["x-ray", "benzonatate", "wheez"]
+}

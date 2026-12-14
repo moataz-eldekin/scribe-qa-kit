@@ -1,0 +1,8 @@
+{
+  "title": "Asthma check (correct note)",
+  "description": "A correct note full of abbreviations and short forms: SOB, CP, PRN, BID, f/u. Nothing should be flagged high or medium.",
+  "patient": { "name": "Priya Natarajan", "age": 41, "sex": "female" },
+  "visit": { "date": "2026-12-09", "setting": "Asthma follow-up" },
+  "scribe": "Scribe A",
+  "tests": "Correct note, abbreviations"
+}

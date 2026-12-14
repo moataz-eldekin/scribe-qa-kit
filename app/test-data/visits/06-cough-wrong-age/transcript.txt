@@ -1,0 +1,20 @@
+Dr. Rivera: Hi Mr. Holloway. I'm Dr. Rivera. Can you confirm your date of birth and age for me?
+Patient: March 3rd, 1972. I'm 54.
+Dr. Rivera: Thank you. What brings you in?
+Patient: A cough that won't go away. About three weeks now. It started with a cold.
+Dr. Rivera: Are you coughing anything up?
+Patient: Some clear mucus in the morning. No blood.
+Dr. Rivera: Any fever, night sweats or weight loss?
+Patient: No fever. No sweats. My weight's the same.
+Dr. Rivera: Any shortness of breath or wheezing?
+Patient: A little wheezy at night sometimes.
+Dr. Rivera: Any heartburn or acid in your throat?
+Patient: No.
+Dr. Rivera: Your oxygen is 98 percent and your temperature is 98.4. Let me listen. Some scattered wheezes, no crackles. Throat looks normal.
+Patient: Is it pneumonia?
+Dr. Rivera: I don't hear signs of pneumonia, but since it's been three weeks, I'd like a chest X-ray.
+Patient: Okay.
+Dr. Rivera: This is probably a cough that lingers after a viral infection, with some airway irritation. I'll prescribe benzonatate, 100 milligrams three times a day as needed for cough.
+Patient: Thanks.
+Dr. Rivera: If it's still going in three weeks, or you cough up blood or get short of breath, come back sooner.
+Patient: Will do.

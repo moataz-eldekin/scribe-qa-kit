@@ -1,0 +1,20 @@
+Dr. Rivera: Hi Ms. Okafor, what brings you in today?
+Patient: My left knee. It's been hurting for about three weeks, ever since I spent a weekend kneeling in the garden.
+Dr. Rivera: Where in the knee is the pain?
+Patient: Mostly on the inside of the left knee. It's worse going down stairs.
+Dr. Rivera: Any swelling, locking or giving way?
+Patient: It swells a little by the evening. It hasn't locked or given way.
+Dr. Rivera: Any fever, redness or warmth?
+Patient: No fever. I haven't noticed any redness.
+Dr. Rivera: What have you tried for it?
+Patient: Ice, and Tylenol a couple of times. It helps a bit.
+Dr. Rivera: Any problems with the right knee?
+Patient: No, the right one is fine.
+Dr. Rivera: Let me take a look. There's mild swelling over the left knee, no redness and no warmth. You're tender along the inner joint line. Your ligaments feel stable. The McMurray test is negative. You have full range of motion, with some pain at the end of bending.
+Patient: Is it torn?
+Dr. Rivera: Nothing on the exam suggests a tear. I think this is most likely irritation from the kneeling, possibly with some arthritis underneath. I'd like an X-ray of the left knee to look at the joint.
+Patient: Okay.
+Dr. Rivera: For the pain, take ibuprofen 400 milligrams three times a day with food, for up to ten days. Keep icing it after activity.
+Patient: Any exercises?
+Dr. Rivera: Yes, I'll give you a sheet of quad strengthening exercises. If it's not better in four weeks, we'll talk about physical therapy.
+Patient: Thank you.

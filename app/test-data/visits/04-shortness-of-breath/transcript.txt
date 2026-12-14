@@ -1,0 +1,20 @@
+Dr. Rivera: Hello Mrs. Price. Tell me what's been happening.
+Patient: For about a month I get out of breath going up the stairs. I have to stop halfway, which I never used to.
+Dr. Rivera: Do you get any chest pain or pressure when that happens?
+Patient: No, no chest pain at all. Just the breathing.
+Dr. Rivera: Any swelling in your legs, or waking up at night short of breath?
+Patient: My ankles are a little puffy by the evening. I sleep on two pillows, same as always.
+Dr. Rivera: Any cough, fever or palpitations?
+Patient: No.
+Dr. Rivera: Have you been more tired than usual?
+Patient: Yes, I'm tired a lot more.
+Dr. Rivera: Your oxygen is 96 percent, blood pressure 138 over 84, pulse 88. Let me listen. Your heart is regular, there's a soft murmur. A few crackles at the bottom of both lungs. And there's mild swelling at both ankles.
+Patient: Is it my heart?
+Dr. Rivera: It could be. I want to check how your heart is pumping. We'll do an ECG here today, and I'm ordering an echocardiogram, an ultrasound of the heart.
+Patient: Okay.
+Dr. Rivera: I'm also ordering blood work today: a BNP, a blood count and kidney function.
+Patient: Fine.
+Dr. Rivera: The ECG shows a normal rhythm with no acute changes. I'd like to see you back in two weeks to go over the echo and the blood work.
+Patient: Two weeks. Okay.
+Dr. Rivera: If you get chest pain, can't catch your breath at rest, or the swelling gets much worse, call 911 or go to the emergency room.
+Patient: I will. Thank you.

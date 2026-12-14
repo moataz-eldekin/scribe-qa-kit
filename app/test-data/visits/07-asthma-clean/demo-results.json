@@ -1,0 +1,627 @@
+{
+ "chunks": {
+  "fd401aa44ffa537e": {
+   "facts": [
+    {
+     "line": "N4",
+     "kind": "identity",
+     "subject": "age",
+     "value": "41",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "41 y/o F with asthma."
+    },
+    {
+     "line": "N4",
+     "kind": "identity",
+     "subject": "sex",
+     "value": "female",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "41 y/o F with asthma."
+    },
+    {
+     "line": "N4",
+     "kind": "problem",
+     "subject": "asthma",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "41 y/o F with asthma."
+    },
+    {
+     "line": "N5",
+     "kind": "symptom",
+     "subject": "albuterol use",
+     "value": "3-4x/week over the past month",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Increased albuterol use over the past month, 3-4x/week."
+    },
+    {
+     "line": "N6",
+     "kind": "symptom",
+     "subject": "asthma trigger cold air",
+     "value": "during morning runs",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "cold air during morning runs"
+    },
+    {
+     "line": "N6",
+     "kind": "history",
+     "subject": "upper respiratory infection",
+     "value": "2 weeks ago",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "a URI 2 weeks ago"
+    },
+    {
+     "line": "N7",
+     "kind": "symptom",
+     "subject": "nocturnal symptoms",
+     "value": "1x/week",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Nocturnal sx about 1x/week."
+    },
+    {
+     "line": "N8",
+     "kind": "symptom",
+     "subject": "chest pain",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "Denies CP."
+    },
+    {
+     "line": "N9",
+     "kind": "symptom",
+     "subject": "shortness of breath at rest",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No SOB at rest"
+    },
+    {
+     "line": "N9",
+     "kind": "symptom",
+     "subject": "exertional shortness of breath",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "exertional SOB relieved by albuterol"
+    },
+    {
+     "line": "N10",
+     "kind": "medication",
+     "subject": "fluticasone nasal spray",
+     "value": "every morning",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Uses fluticasone nasal spray every morning for allergic rhinitis."
+    },
+    {
+     "line": "N10",
+     "kind": "problem",
+     "subject": "allergic rhinitis",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "fluticasone nasal spray every morning for allergic rhinitis"
+    },
+    {
+     "line": "N12",
+     "kind": "allergy",
+     "subject": "drug allergy",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "NKDA"
+    },
+    {
+     "line": "N14",
+     "kind": "vital",
+     "subject": "oxygen saturation",
+     "value": "98%",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "SpO2 98%"
+    },
+    {
+     "line": "N14",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "118/76",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "BP 118/76"
+    },
+    {
+     "line": "N15",
+     "kind": "exam",
+     "subject": "end-expiratory wheezes",
+     "value": "faint",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Faint end-expiratory wheezes"
+    },
+    {
+     "line": "N15",
+     "kind": "exam",
+     "subject": "lung sounds",
+     "value": "clear",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "otherwise clear"
+    },
+    {
+     "line": "N16",
+     "kind": "result",
+     "subject": "peak flow",
+     "value": "380 L/min",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Peak flow 380 L/min (personal best ~450, about 85%)"
+    },
+    {
+     "line": "N18",
+     "kind": "problem",
+     "subject": "asthma",
+     "value": "not well controlled",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Asthma, not well controlled (rescue use >2x/week, nighttime symptoms)."
+    },
+    {
+     "line": "N19",
+     "kind": "plan",
+     "subject": "budesonide-formoterol",
+     "value": "160/4.5, 2 puffs BID",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Start budesonide-formoterol (Symbicort) 160/4.5, 2 puffs BID."
+    },
+    {
+     "line": "N20",
+     "kind": "plan",
+     "subject": "rinse mouth after use",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Rinse mouth after use."
+    },
+    {
+     "line": "N21",
+     "kind": "plan",
+     "subject": "albuterol",
+     "value": "2 puffs PRN",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Continue albuterol 2 puffs PRN."
+    },
+    {
+     "line": "N22",
+     "kind": "plan",
+     "subject": "albuterol before exercise",
+     "value": "15 min before exercise in cold air",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Albuterol 15 min before exercise in cold air."
+    },
+    {
+     "line": "N23",
+     "kind": "plan",
+     "subject": "fluticasone nasal spray",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Continue fluticasone nasal spray."
+    },
+    {
+     "line": "N24",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "6 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "F/u 6 weeks."
+    }
+   ]
+  },
+  "8c2a122706a7b164": {
+   "facts": [
+    {
+     "line": "T1",
+     "kind": "problem",
+     "subject": "asthma",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "How's the asthma been?"
+    },
+    {
+     "line": "T2",
+     "kind": "medication",
+     "subject": "rescue inhaler",
+     "value": "3 or 4 times a week",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I've used my rescue inhaler more, maybe three or four times a week"
+    },
+    {
+     "line": "T4",
+     "kind": "symptom",
+     "subject": "asthma triggers",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Cold air when I run in the morning, and I had a cold two weeks ago"
+    },
+    {
+     "line": "T4",
+     "kind": "history",
+     "subject": "cold",
+     "value": "2 weeks ago",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I had a cold two weeks ago"
+    },
+    {
+     "line": "T6",
+     "kind": "symptom",
+     "subject": "nighttime coughing or wheezing",
+     "value": "once a week",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Maybe once a week"
+    },
+    {
+     "line": "T8",
+     "kind": "symptom",
+     "subject": "chest pain",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No chest pain"
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "shortness of breath at rest",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "No, only when I'm running"
+    },
+    {
+     "line": "T10",
+     "kind": "symptom",
+     "subject": "shortness of breath with running",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "only when I'm running, and it gets better with the inhaler"
+    },
+    {
+     "line": "T11",
+     "kind": "medication",
+     "subject": "fluticasone nasal spray",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Are you still using the fluticasone spray for your nose?"
+    },
+    {
+     "line": "T12",
+     "kind": "medication",
+     "subject": "fluticasone nasal spray",
+     "value": "every morning",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Yes, every morning, it helps my allergies"
+    },
+    {
+     "line": "T12",
+     "kind": "problem",
+     "subject": "allergies",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "it helps my allergies"
+    },
+    {
+     "line": "T14",
+     "kind": "allergy",
+     "subject": "medicine allergies",
+     "value": null,
+     "side": null,
+     "status": "absent",
+     "about": "patient",
+     "quote": "None"
+    },
+    {
+     "line": "T15",
+     "kind": "vital",
+     "subject": "oxygen saturation",
+     "value": "98%",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your oxygen is 98 percent"
+    },
+    {
+     "line": "T15",
+     "kind": "vital",
+     "subject": "blood pressure",
+     "value": "118/76",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "blood pressure 118 over 76"
+    },
+    {
+     "line": "T15",
+     "kind": "exam",
+     "subject": "lung exam",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "A few faint wheezes at the end of breathing out, otherwise clear"
+    },
+    {
+     "line": "T15",
+     "kind": "result",
+     "subject": "peak flow",
+     "value": "380",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Your peak flow is 380"
+    },
+    {
+     "line": "T15",
+     "kind": "result",
+     "subject": "peak flow personal best",
+     "value": "450",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "your best is about 450"
+    },
+    {
+     "line": "T17",
+     "kind": "result",
+     "subject": "peak flow percent of best",
+     "value": "85%",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "About 85 percent of your best"
+    },
+    {
+     "line": "T17",
+     "kind": "plan",
+     "subject": "budesonide formoterol inhaler",
+     "value": "160/4.5, 2 puffs twice a day",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "I'll start budesonide formoterol, the Symbicort inhaler, 160 over 4.5, two puffs twice a day"
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "budesonide formoterol inhaler",
+     "value": "every day",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Yes, every day"
+    },
+    {
+     "line": "T19",
+     "kind": "plan",
+     "subject": "mouth rinse after inhaler",
+     "value": null,
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Rinse your mouth after"
+    },
+    {
+     "line": "T19",
+     "kind": "medication",
+     "subject": "albuterol",
+     "value": "2 puffs as needed",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Keep the albuterol for when you need it, two puffs as needed"
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "albuterol before running",
+     "value": "15 minutes before running in cold air",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Use the albuterol 15 minutes before you run in cold air"
+    },
+    {
+     "line": "T21",
+     "kind": "plan",
+     "subject": "follow-up visit",
+     "value": "6 weeks",
+     "side": null,
+     "status": "present",
+     "about": "patient",
+     "quote": "Let's follow up in six weeks"
+    }
+   ]
+  }
+ },
+ "reviews": {
+  "d224423824639dbb": {
+   "reviews": [
+    {
+     "flag": "F1",
+     "reason": "T15 says 'A few faint wheezes at the end of breathing out, otherwise clear,' which is the same as 'Faint end-expiratory wheezes, otherwise clear' in clinical terms.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T15"
+     ],
+     "lines": [
+      "N15"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F2",
+     "reason": "T15 describes lung exam findings: 'A few faint wheezes at the end of breathing out, otherwise clear,' which the note captures in N15.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T15"
+     ],
+     "lines": [
+      "N15"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F3",
+     "reason": "T2 says 'this past month I've used my rescue inhaler more, maybe three or four times a week,' which matches N5. 'Rescue inhaler' is albuterol, confirmed by T17 and T19.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T2"
+     ],
+     "lines": [
+      "N5"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F4",
+     "reason": "T4 says 'I had a cold two weeks ago.' 'URI' is the standard clinical term for a cold, so N6's 'URI 2 weeks ago' is a paraphrase.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T4"
+     ],
+     "lines": [
+      "N6"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F5",
+     "reason": "T5 asks about 'waking up at night with coughing or wheezing' and T6 answers 'Maybe once a week.' N7 says 'Nocturnal sx about 1x/week,' which is the same thing in clinical terms.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T5",
+      "T6"
+     ],
+     "lines": [
+      "N7"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F6",
+     "reason": "T12 says 'it helps my allergies.' 'Allergic rhinitis' is the standard clinical term for allergies affecting the nose, so N10 is a paraphrase.",
+     "verdict": "not_real",
+     "why": "paraphrase",
+     "turns": [
+      "T12"
+     ],
+     "lines": [
+      "N10"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F7",
+     "reason": "N7 says 'Nocturnal sx about 1x/week,' which covers the nighttime coughing or wheezing described in T5 and T6.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T5",
+      "T6"
+     ],
+     "lines": [
+      "N7"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F8",
+     "reason": "N10 says 'Uses fluticasone nasal spray every morning for allergic rhinitis,' which covers the allergies mentioned in T12. 'Allergic rhinitis' is the clinical term for the nasal allergies the patient describes.",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T12"
+     ],
+     "lines": [
+      "N10"
+     ],
+     "fix": null
+    },
+    {
+     "flag": "F9",
+     "reason": "N15 says 'Faint end-expiratory wheezes, otherwise clear,' which is the clinical equivalent of T15's 'A few faint wheezes at the end of breathing out, otherwise clear.'",
+     "verdict": "not_real",
+     "why": "covered",
+     "turns": [
+      "T15"
+     ],
+     "lines": [
+      "N15"
+     ],
+     "fix": null
+    }
+   ]
+  }
+ }
+}
