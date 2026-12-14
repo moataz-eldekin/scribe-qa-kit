@@ -249,7 +249,7 @@ function ScoreCard({ visit }: { visit: Visit }) {
         <span className="text-[14px] text-graphite">Verdict</span>
         <span className="font-serif text-[30px] leading-tight tracking-[-0.02em]">{VERDICT_LABELS[s.verdict]}</span>
         <span className="text-[14px] text-graphite">
-          {s.supported} of {s.noteFacts} note facts match what was said{s.cleared ? ` · ${s.cleared} flag${s.cleared === 1 ? "" : "s"} cleared` : ""}
+          {s.supported} of {s.noteFacts} note facts match what was said{s.cleared ? ` · ${s.cleared} flag${s.cleared === 1 ? "" : "s"} cleared or dismissed` : ""}
         </span>
       </div>
       {cells.map(([label, t]) => (
